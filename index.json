@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T18:04:06.833552+00:00",
+  "generated": "2026-11-28T18:38:55.782336+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -2353,11 +2353,12 @@
       "repository": "osysharp/look",
       "description": "Osysharp.Look \u2014 an Osy# package. The Osyrin v3 look: base theme, type scale, chips, headers, cards, tables and states, over the Ui kit.",
       "availability": "Published",
-      "version": "0.38.0",
+      "version": "0.39.0",
       "use": "use Osysharp.Look@0;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "0.39.0",
         "0.38.0",
         "0.37.0",
         "0.36.0",
