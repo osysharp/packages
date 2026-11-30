@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T10:45:00.419056+00:00",
+  "generated": "2026-11-30T12:40:56.281659+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -2211,11 +2211,12 @@
       "repository": "osysharp/llm",
       "description": "Osysharp.Llm \u2014 an Osy# package. calling a model: the provider and router contracts, the call path (route, reserve, call, fall back, meter), a price book and budgets with hard limits, typed extraction and typed decisions, and a scripted model for tests.",
       "availability": "Published",
-      "version": "3.13.0",
+      "version": "3.14.0",
       "use": "use Osysharp.Llm@3;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "3.14.0",
         "3.13.0",
         "3.12.0",
         "3.11.0",
@@ -2892,12 +2893,13 @@
       "repository": "osysharp/models",
       "description": "Osysharp.Models.Anthropic \u2014 an Osy# package. the Anthropic Messages API as a model provider for Osysharp.Llm \u2014 complete and stream, with prompt caching, tool choice and structured output.",
       "availability": "Published",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "use": "use Osysharp.Models.Anthropic@1 { egress \u0022api.anthropic.com\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "anthropic",
       "versions": [
+        "1.8.0",
         "1.7.0",
         "1.6.0",
         "1.5.1",
@@ -2910,7 +2912,7 @@
         "0.1.1",
         "0.1.0"
       ],
-      "minPlatform": "0.26.0"
+      "minPlatform": "0.27.0"
     },
     {
       "name": "Osysharp.Models.Gemini",
@@ -6018,11 +6020,12 @@
       "repository": "osysharp/useraccounts",
       "description": "Osysharp.UserAccounts \u2014 an Osy# package. sign-in (password, or a provider such as Google or GitHub, linked from the account page), sign-up, password reset and change, verified address change (one the desk can start, confirmed from the new address) and verification, an address proven by a mailed link or code, two-step sign-in with an authenticator app and recovery codes, passkeys (several per account, to sign in with no password and no code, and to turn password sign-in off), a phone number for calls (any number, never texted) or for texts (proven by a texted code \u2014 to sign in with, or as an optional second step), and accounts made for somebody who never signs in (a child, a walk-in) by whoever the app names, given an address later \u2014 with pages \u2014 on Osysharp.Identity. Staff are given their roles with Osysharp.UserManagement.",
       "availability": "Published",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "use": "use Osysharp.UserAccounts@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.4.0",
         "2.3.0",
         "2.2.1",
         "2.2.0",
@@ -6043,13 +6046,14 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.25.2",
+      "minPlatform": "0.27.0",
       "exports": [
         "AccountsAppName",
         "AccountsLink",
         "AccountsPageFacts",
         "AddPasskey",
         "AddressDomain",
+        "AddressIsProven",
         "AddressMailProblem",
         "AddressMailProblems",
         "Admit",
