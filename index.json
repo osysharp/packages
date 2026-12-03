@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:51:03.589418+00:00",
+  "generated": "2026-12-03T14:48:12.191723+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -4537,11 +4537,7 @@
         "1.5.0",
         "1.4.0",
         "1.2.0",
-        "1.0.3",
-        "1.0.2",
-        "1.0.1",
-        "1.0.0",
-        "0.8.0"
+        "1.0.3"
       ],
       "minPlatform": "0.27.1",
       "exports": [
@@ -5165,8 +5161,7 @@
         "osy-completes-osysharp-bankid"
       ],
       "versions": [
-        "0.3.0",
-        "0.2.1"
+        "0.3.0"
       ],
       "minPlatform": "0.14.0",
       "exports": [
@@ -5355,60 +5350,60 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Looks.Drop \u2014 an Osy# package. a shop look \u2014 the drop: black, a poster face in capitals, a ticker, mono labels, a signal-orange accent.",
       "availability": "Published",
-      "version": "0.6.0",
-      "use": "use Osysharp.Shop.Looks.Drop@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Shop.Looks.Drop@1;",
       "stars": 0,
       "source": "topic",
       "folder": "looks/drop",
       "versions": [
+        "1.0.0",
         "0.6.0",
         "0.5.0",
         "0.4.0",
         "0.3.0",
         "0.2.2"
       ],
-      "minPlatform": "0.19.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Shop.Looks.Fitting",
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Looks.Fitting \u2014 an Osy# package. a shop look \u2014 the fitting room: dark chocolate, Young Serif in italic, the piece pinned to half the screen, amber.",
       "availability": "Published",
-      "version": "0.6.0",
-      "use": "use Osysharp.Shop.Looks.Fitting@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Shop.Looks.Fitting@1;",
       "stars": 0,
       "source": "topic",
       "folder": "looks/fitting",
       "versions": [
+        "1.0.0",
         "0.6.0",
         "0.5.0",
         "0.4.0",
         "0.3.0",
         "0.2.2"
       ],
-      "minPlatform": "0.19.0",
-      "exports": [
-        "FittingArtSlug"
-      ]
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Shop.Looks.Index",
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Looks.Index \u2014 an Osy# package. a shop look \u2014 the index: grey, black Geist, mono prices, the shelf tree always in view, an acid-lime accent.",
       "availability": "Published",
-      "version": "0.6.0",
-      "use": "use Osysharp.Shop.Looks.Index@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Shop.Looks.Index@1;",
       "stars": 0,
       "source": "topic",
       "folder": "looks/index",
       "versions": [
+        "1.0.0",
         "0.6.0",
         "0.5.0",
         "0.4.0",
         "0.3.0",
         "0.2.2"
       ],
-      "minPlatform": "0.19.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Shop.Looks.Kiosk",
@@ -5437,19 +5432,20 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Looks.Loud \u2014 an Osy# package. a shop look \u2014 loud: hot yellow, black poster type in capitals, a ticker, an electric-blue accent.",
       "availability": "Published",
-      "version": "0.6.0",
-      "use": "use Osysharp.Shop.Looks.Loud@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Shop.Looks.Loud@1;",
       "stars": 0,
       "source": "topic",
       "folder": "looks/loud",
       "versions": [
+        "1.0.0",
         "0.6.0",
         "0.5.0",
         "0.4.0",
         "0.3.0",
         "0.2.2"
       ],
-      "minPlatform": "0.19.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Shop.Looks.Rail",
@@ -5500,19 +5496,20 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Looks.Swap \u2014 an Osy# package. a shop look \u2014 the swap sheet: white, a condensed grotesk and mono lot labels, the shelves in a column, signal red.",
       "availability": "Published",
-      "version": "0.6.0",
-      "use": "use Osysharp.Shop.Looks.Swap@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Shop.Looks.Swap@1;",
       "stars": 0,
       "source": "topic",
       "folder": "looks/swap",
       "versions": [
+        "1.0.0",
         "0.6.0",
         "0.5.0",
         "0.4.0",
         "0.3.0",
         "0.2.2"
       ],
-      "minPlatform": "0.19.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Shop.Reviews",
