@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T02:08:58.363265+00:00",
+  "generated": "2026-12-03T05:31:00.422963+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -810,12 +810,13 @@
       "repository": "osysharp/assignments",
       "description": "Osysharp.Assignments.Allocations \u2014 an Osy# package. shared resources between assignments: a pool with a counted amount (stock, hours, money), claims that are held or refused so two assignments never hold the same unit, claims that wait their turn, what happens when there is less than was thought (the pool is overdrawn, each holder is told, the pool\u0027s keeper decides who gives way), and release when an assignment closes; with the pool\u0027s page and a panel on every assignment",
       "availability": "Published",
-      "version": "1.5.0",
-      "use": "use Osysharp.Assignments.Allocations@1;",
+      "version": "2.0.0",
+      "use": "use Osysharp.Assignments.Allocations@2;",
       "stars": 0,
       "source": "topic",
       "folder": "allocations",
       "versions": [
+        "2.0.0",
         "1.5.0",
         "1.4.0",
         "1.3.1",
@@ -823,32 +824,7 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.27.0",
-      "exports": [
-        "AllocationsOf",
-        "Amount",
-        "AskFor",
-        "Claim",
-        "ClaimUnder",
-        "CorrectPool",
-        "CutAllocation",
-        "EndWaitingWork",
-        "GiveBackWhenCalledOff",
-        "GiveBackWhenDone",
-        "GiveBackWhenFailed",
-        "HoldersOf",
-        "LeftIn",
-        "LineOf",
-        "OpenPool",
-        "PoolBy",
-        "PoolOf",
-        "ReleaseAllocation",
-        "RenamePool",
-        "RequireClaimable",
-        "ServeWhoWaits",
-        "UseAllocation",
-        "WaitingWorkKey"
-      ]
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Assignments.WorkQueues",
@@ -1008,18 +984,19 @@
       "repository": "osysharp/carriers",
       "description": "Osysharp.Carriers.PostNord \u2014 an Osy# package. PostNord parcels \u2014 booking with a PDF label, track \u0026 trace, service points, and a delivery provider.",
       "availability": "Published",
-      "version": "0.2.0",
-      "use": "use Osysharp.Carriers.PostNord@0 { egress \u0022api2.postnord.com\u0022; }",
+      "version": "1.0.0",
+      "use": "use Osysharp.Carriers.PostNord@1 { egress \u0022api2.postnord.com\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "postnord",
       "versions": [
+        "1.0.0",
         "0.2.0",
         "0.1.2",
         "0.1.1",
         "0.1.0"
       ],
-      "minPlatform": "0.14.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Carriers.Sendcloud",
@@ -2864,15 +2841,16 @@
       "repository": "osysharp/microsoftgraph",
       "description": "Osysharp.MicrosoftGraph \u2014 an Osy# package. Microsoft 365 through Graph \u2014 mail, calendar and files, as the signed-in user or as the app.",
       "availability": "Published",
-      "version": "0.2.0",
-      "use": "use Osysharp.MicrosoftGraph@0 { egress \u0022graph.microsoft.com\u0022; secret \u0022GraphToken\u0022; }",
+      "version": "1.0.0",
+      "use": "use Osysharp.MicrosoftGraph@1 { egress \u0022graph.microsoft.com\u0022; secret \u0022GraphToken\u0022; }",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.0.0",
         "0.2.0",
         "0.1.1"
       ],
-      "minPlatform": "0.14.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Models.Anthropic",
@@ -3238,18 +3216,19 @@
       "repository": "osysharp/payments",
       "description": "Osysharp.Payments.Klarna \u2014 an Osy# package. Klarna payments \u2014 a session, an order, and the capture/refund half that comes after.",
       "availability": "Published",
-      "version": "0.2.0",
-      "use": "use Osysharp.Payments.Klarna@0 { egress \u0022api.klarna.com\u0022; }",
+      "version": "1.0.0",
+      "use": "use Osysharp.Payments.Klarna@1 { egress \u0022api.klarna.com\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "klarna",
       "versions": [
+        "1.0.0",
         "0.2.0",
         "0.1.2",
         "0.1.1",
         "0.1.0"
       ],
-      "minPlatform": "0.14.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Payments.Stripe",
@@ -3273,26 +3252,18 @@
       "repository": "osysharp/payments",
       "description": "Osysharp.Payments.Swish \u2014 an Osy# package. Swish payments \u2014 a request to the payer\u0027s phone or a QR code, status asked of Swish over mutual TLS, and refunds.",
       "availability": "Published",
-      "version": "0.2.0",
-      "use": "use Osysharp.Payments.Swish@0 { egress \u0022cpc.getswish.net\u0022; egress \u0022mss.cpc.getswish.net\u0022; egress \u0022mpc.getswish.net\u0022; clientCert \u0022SwishCert\u0022; }",
+      "version": "1.0.0",
+      "use": "use Osysharp.Payments.Swish@1 { egress \u0022cpc.getswish.net\u0022; egress \u0022mss.cpc.getswish.net\u0022; egress \u0022mpc.getswish.net\u0022; clientCert \u0022SwishCert\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "swish",
       "versions": [
+        "1.0.0",
         "0.2.0",
         "0.1.1",
         "0.1.0"
       ],
-      "minPlatform": "0.14.0",
-      "exports": [
-        "IsSwishId",
-        "SwishAmount",
-        "SwishInstructionId",
-        "SwishMessage",
-        "SwishMinor",
-        "SwishPhone",
-        "SwishReference"
-      ]
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.PdfViewer",
@@ -3546,8 +3517,8 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Agents \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Agents \u2014 what the app\u0027s AI agents did for a person and about a person: found by the account it was for and by what the app marked it as about, in their copy of their data, kept out of use on request, erased on request while every record\u0027s hash chain still verifies, its content gone after a month and the record after seven for everybody, with legal holds honoured.",
       "availability": "Published",
-      "version": "2.1.0",
-      "use": "use Osysharp.Privacy.Agents@2;",
+      "version": "3.0.0",
+      "use": "use Osysharp.Privacy.Agents@3;",
       "stars": 0,
       "source": "topic",
       "folder": "agents",
@@ -3556,40 +3527,13 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.0.0",
         "2.1.0",
         "2.0.0",
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.27.0",
-      "exports": [
-        "AddRoot",
-        "AgentContentCategory",
-        "AgentCorrectionsCategory",
-        "AgentInstructionKind",
-        "AgentOversightCategory",
-        "AgentRecordCategory",
-        "AgentTeachingCategory",
-        "AgentWorkKind",
-        "AgentWorkOf",
-        "CorrectionsAbout",
-        "ExportAgentContent",
-        "ExportAgentRecord",
-        "ExportCorrections",
-        "ExportTaught",
-        "HelpItem",
-        "HelpRow",
-        "InstructionsAbout",
-        "IsAgentWorkHeld",
-        "LooseHelpOf",
-        "MarkAgentInstructionAbout",
-        "MarkAgentWorkAbout",
-        "OversawBy",
-        "PersonOf",
-        "StandingRulesFor",
-        "SubjectOfAccounts",
-        "TaughtBy"
-      ]
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Privacy.Agents.HumanRequests",
@@ -3617,7 +3561,7 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Assignments \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Assignments \u2014 the people on an assignment (found by account) and the person an assignment is about (found by what the app marked): in their copy of their data, kept out of use on request, and erased on request while the assignment, its criteria and how it ended stay \u2014 a colleague reads as somebody no longer here, the person it was about as a former customer; an assignment about somebody loses its words two years after it closed, with legal holds honoured.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.Privacy.Assignments@2;",
       "stars": 0,
       "source": "topic",
@@ -3627,13 +3571,14 @@
         "osy-completes-osysharp-assignments"
       ],
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Privacy.ClassBookings",
@@ -3661,8 +3606,8 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Conversations \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Conversations \u2014 complaints kept RESTRICTED for legal claims \u2014 read only for a claim, every read logged \u2014 while the rest of a person\u0027s conversations, their contact points and the redacted copies are erased on request, a daily purge that ends every conversation\u0027s period, the app\u0027s own say on which conversations concern a claim, and a person with no account proving their address to ask for themselves.",
       "availability": "Published",
-      "version": "0.8.0",
-      "use": "use Osysharp.Privacy.Conversations@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Privacy.Conversations@1;",
       "stars": 0,
       "source": "topic",
       "folder": "conversations",
@@ -3671,30 +3616,14 @@
         "osy-completes-osysharp-conversations"
       ],
       "versions": [
+        "1.0.0",
         "0.8.0",
         "0.7.0",
         "0.6.3",
         "0.6.2",
         "0.6.1"
       ],
-      "minPlatform": "0.22.0",
-      "exports": [
-        "AnalysisCategory",
-        "ClaimsCategory",
-        "ClaimsKeptUntil",
-        "ClaimsOf",
-        "ConversationForAClaim",
-        "ConversationsOf",
-        "HeldAsACase",
-        "IsConversationHeld",
-        "LastOf",
-        "MaskedAddress",
-        "PartiesOf",
-        "PointsCategory",
-        "ServiceCategory",
-        "ServiceOf",
-        "SubjectOfParty"
-      ]
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Privacy.Guardianship",
@@ -3722,7 +3651,7 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.HumanRequests \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.HumanRequests \u2014 the requests put to a person (by account, or by the address a link was sent to) and the requests marked as about them: in their copy of their data with what they were asked and answered, kept out of use, and erased when they ask \u2014 the request left standing with how it ended, and a process run that told it told again without them",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.Privacy.HumanRequests@2;",
       "stars": 0,
       "source": "topic",
@@ -3732,10 +3661,11 @@
         "osy-completes-osysharp-humanrequests"
       ],
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.1.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Privacy.IncidentReports",
@@ -4021,7 +3951,7 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.WorkRepositories \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.WorkRepositories \u2014 the items of an assignment\u0027s repository that are about a person (found by what the app marked, or by the assignment they belong to) and what a person contributed (found by account): in their copy of their data, kept out of use on request, erased on request while each item keeps its place in the record, and each kind erased for everybody when its own period ends \u2014 the app\u0027s rule per kind as a category the tenant can change, with legal holds honoured.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.Privacy.WorkRepositories@2;",
       "stars": 0,
       "source": "topic",
@@ -4031,13 +3961,14 @@
         "osy-completes-osysharp-workrepositories"
       ],
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.ProblemReports",
@@ -4624,11 +4555,12 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop \u2014 an Osy# package. an online shop\u0027s backend \u2014 catalogue, bag, orders, pluggable payment and delivery providers, returns, mail and the staff desk \u2014 with its customers and staff signing in through Osysharp.UserAccounts.",
       "availability": "Published",
-      "version": "1.15.1",
+      "version": "1.16.0",
       "use": "use Osysharp.Shop@1 { egress \u0022api.resend.com\u0022; secret \u0022ResendApiKey\u0022; }",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.16.0",
         "1.15.1",
         "1.15.0",
         "1.14.0",
@@ -4649,7 +4581,7 @@
         "1.0.0",
         "0.8.0"
       ],
-      "minPlatform": "0.27.0",
+      "minPlatform": "0.27.1",
       "exports": [
         "AcceptReturn",
         "AcceptTerms",
@@ -5311,8 +5243,8 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.BankIdAgeCheck \u2014 an Osy# package. Age verification with Swedish BankID \u2014 the shop\u0027s AgeVerifier, over mutual TLS.",
       "availability": "Published",
-      "version": "0.8.0",
-      "use": "use Osysharp.Shop.BankIdAgeCheck@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Shop.BankIdAgeCheck@1;",
       "stars": 0,
       "source": "topic",
       "folder": "bankidagecheck",
@@ -5321,19 +5253,14 @@
         "osy-completes-osysharp-bankid"
       ],
       "versions": [
+        "1.0.0",
         "0.8.0",
         "0.7.0",
         "0.6.0",
         "0.5.0",
         "0.4.0"
       ],
-      "minPlatform": "0.24.0",
-      "exports": [
-        "BankIdFailed",
-        "BankIdWaiting",
-        "BirthDateOfPersonalNumber",
-        "LuhnHolds"
-      ]
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Shop.Bookkeeping",
@@ -5388,38 +5315,17 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Discounts \u2014 an Osy# package. discount codes for the shop \u2014 percent, amount or free delivery, with limits and dates.",
       "availability": "Published",
-      "version": "0.7.0",
-      "use": "use Osysharp.Shop.Discounts@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Shop.Discounts@1;",
       "stars": 0,
       "source": "topic",
       "folder": "discounts",
       "versions": [
+        "1.0.0",
         "0.7.0",
         "0.6.0"
       ],
-      "minPlatform": "0.17.0",
-      "exports": [
-        "AmountIn",
-        "ApplyCode",
-        "ApplyCodeOn",
-        "BagCodes",
-        "CodeCurrencies",
-        "CodeDates",
-        "CodeGives",
-        "CodesRunning",
-        "CountTheCodes",
-        "CreateCode",
-        "GiveCode",
-        "GiveTheCodesBack",
-        "GivenToAnother",
-        "Normal",
-        "RemoveCode",
-        "SetCodeAmountIn",
-        "Unusable",
-        "UnusableAt",
-        "UnusableIn",
-        "UsedUp"
-      ]
+      "minPlatform": "0.27.1"
     },
     {
       "name": "Osysharp.Shop.ExchangeRates",
@@ -5651,31 +5557,19 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Reviews \u2014 an Osy# package. product reviews for the shop \u2014 verified buyers only, moderated by staff, averaged for search engines.",
       "availability": "Published",
-      "version": "0.7.0",
-      "use": "use Osysharp.Shop.Reviews@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Shop.Reviews@1;",
       "stars": 0,
       "source": "topic",
       "folder": "reviews",
       "versions": [
+        "1.0.0",
         "0.7.0",
         "0.6.0"
       ],
-      "minPlatform": "0.22.0",
+      "minPlatform": "0.27.1",
       "exports": [
-        "ApproveReview",
-        "BoughtIt",
-        "HideReview",
-        "MyReview",
-        "PublishedReviews",
-        "ReviewProblem",
-        "ReviewSummaryOf",
-        "ReviewsGoLiveAtOnce",
-        "ReviseReview",
-        "Reword",
-        "SetReviewsGoLiveAtOnce",
-        "SignatureOf",
-        "WriteReview",
-        "policy HasBought"
+        "policy ProductReview.HasBought"
       ]
     },
     {
