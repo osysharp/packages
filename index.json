@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T00:04:22.570424+00:00",
+  "generated": "2026-12-04T03:00:35.702429+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -3111,12 +3111,13 @@
       "repository": "osysharp/payments",
       "description": "Osysharp.Payments.Stripe \u2014 an Osy# package. card payments through Stripe \u2014 payment intents, checkout sessions, customers, refunds, verified webhooks, and a payments-contract provider.",
       "availability": "Published",
-      "version": "0.3.0",
-      "use": "use Osysharp.Payments.Stripe@0 { egress \u0022api.stripe.com\u0022; }",
+      "version": "1.0.0",
+      "use": "use Osysharp.Payments.Stripe@1 { egress \u0022api.stripe.com\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "stripe",
       "versions": [
+        "1.0.0",
         "0.3.0",
         "0.2.0",
         "0.1.1",
@@ -5659,12 +5660,13 @@
       "repository": "osysharp/ui",
       "description": "Osysharp.Ui.Looks \u2014 an Osy# package. seven looks for apps on the UI kit \u2014 Ledger, Relay, Civic, Studio, Signal, Folio, Tempo \u2014 each a theme an app derives from and makes its own, each a start for the categories it names.",
       "availability": "Published",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "use": "use Osysharp.Ui.Looks@0;",
       "stars": 0,
       "source": "topic",
       "folder": "looks",
       "versions": [
+        "0.6.0",
         "0.5.0",
         "0.4.0",
         "0.3.0",
@@ -5672,7 +5674,7 @@
         "0.1.1",
         "0.1.0"
       ],
-      "minPlatform": "0.19.0"
+      "minPlatform": "0.28.0"
     },
     {
       "name": "Osysharp.UserAccounts",
@@ -6002,12 +6004,13 @@
       "repository": "osysharp/warehouses",
       "description": "Osysharp.Warehouses.Databricks \u2014 an Osy# package. Databricks as a data source and an export destination: entities read from a SQL warehouse, and changes merged into its tables.",
       "availability": "Published",
-      "version": "0.4.0",
-      "use": "use Osysharp.Warehouses.Databricks@0 { egress \u0022*.cloud.databricks.com\u0022; egress \u0022*.azuredatabricks.net\u0022; egress \u0022*.gcp.databricks.com\u0022; secret \u0022DatabricksToken\u0022; }",
+      "version": "1.0.0",
+      "use": "use Osysharp.Warehouses.Databricks@1 { egress \u0022*.cloud.databricks.com\u0022; egress \u0022*.azuredatabricks.net\u0022; egress \u0022*.gcp.databricks.com\u0022; secret \u0022DatabricksToken\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "databricks",
       "versions": [
+        "1.0.0",
         "0.4.0",
         "0.3.0",
         "0.2.4",
@@ -6015,19 +6018,20 @@
         "0.2.2",
         "0.2.1"
       ],
-      "minPlatform": "0.15.0"
+      "minPlatform": "0.28.0"
     },
     {
       "name": "Osysharp.Warehouses.Snowflake",
       "repository": "osysharp/warehouses",
       "description": "Osysharp.Warehouses.Snowflake \u2014 an Osy# package. Snowflake as a data source and an export destination: entities read from a warehouse, and changes merged into its tables.",
       "availability": "Published",
-      "version": "0.4.0",
-      "use": "use Osysharp.Warehouses.Snowflake@0 { egress \u0022*.snowflakecomputing.com\u0022; secret \u0022SnowflakePrivateKey\u0022; }",
+      "version": "1.0.0",
+      "use": "use Osysharp.Warehouses.Snowflake@1 { egress \u0022*.snowflakecomputing.com\u0022; secret \u0022SnowflakePrivateKey\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "snowflake",
       "versions": [
+        "1.0.0",
         "0.4.0",
         "0.3.0",
         "0.2.4",
@@ -6035,7 +6039,7 @@
         "0.2.2",
         "0.2.1"
       ],
-      "minPlatform": "0.15.0"
+      "minPlatform": "0.28.0"
     },
     {
       "name": "Osysharp.WebAnalytics",
