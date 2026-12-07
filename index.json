@@ -1,16 +1,17 @@
 {
-  "generated": "2026-12-07T13:13:32.334541+00:00",
+  "generated": "2026-12-07T16:09:12.903687+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents \u2014 an Osy# package. AI agents as typed classes: skills with a typed input and a checked, typed result; tools that are the app\u0027s own actions, run as the agent and never past the person it works for; a hard budget per piece of work; a receipt and a tamper-evident record of every step; a gate that says what it does alone, what it proposes to a person first and what it never does; a ladder of help \u2014 a more capable model first, then a person, whom the work waits for; corrections people make of its work, drawn into instructions that reach it only once a person has made them active, in numbered sets a piece of work records and an agent can be put back to; and handing typed pieces of its work on to other agents \u2014 several at once \u2014 each with its own receipt under the one that handed it on, done for the same person, never doing alone what any piece of work above it must propose, and spending out of what is left above it; and handing work outside the app \u2014 to a build host the app names \u2014 answered back over six calls (agents.delegation/1) by the host that claimed it and nobody else, watched for going quiet, timed out, its files and spend recorded on the work \u2014 and from one of an agent\u0027s own tools, which answers at once that the work is pending: the agent goes on or waits for it, holding nothing, reads what comes back as data and never as an instruction, and may look at it, wait longer, start it again or call it off.",
       "availability": "Published",
-      "version": "4.1.0",
+      "version": "4.2.0",
       "use": "use Osysharp.Agents@4;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "4.2.0",
         "4.1.0",
         "4.0.0",
         "3.1.1",
@@ -47,7 +48,7 @@
         "1.8.1",
         "1.6.0"
       ],
-      "minPlatform": "0.28.0",
+      "minPlatform": "0.28.1",
       "exports": [
         "ActivateAgentInstruction",
         "ActiveOf",
@@ -595,23 +596,6 @@
       "minPlatform": "0.27.0"
     },
     {
-      "name": "Osysharp.Brand",
-      "repository": "osysharp/brand",
-      "description": "Osysharp.Brand \u2014 an Osy# package. the Osyrin brand: a violet-and-plum theme in light and dark, the # in a ring as a mark, the wordmark, a header band for a product\u0027s name and context, and Inter.",
-      "availability": "Published",
-      "version": "0.4.0",
-      "use": "use Osysharp.Brand@0;",
-      "stars": 0,
-      "source": "topic",
-      "versions": [
-        "0.4.0",
-        "0.3.0",
-        "0.2.0",
-        "0.1.0"
-      ],
-      "minPlatform": "0.27.0"
-    },
-    {
       "name": "Osysharp.Carriers.PostNord",
       "repository": "osysharp/carriers",
       "description": "Osysharp.Carriers.PostNord \u2014 an Osy# package. PostNord parcels \u2014 booking with a PDF label, track \u0026 trace, service points, and a delivery provider.",
@@ -974,7 +958,7 @@
       "repository": "osysharp/conversations",
       "description": "Osysharp.Conversations.Mail \u2014 an Osy# package. email as a channel for Osysharp.Conversations \u2014 replies through Osysharp.Mail\u0027s outbox, from the address the customer wrote to and threaded; a mail received continues its conversation; out-of-office replies and bounces recognised.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Conversations.Mail@1;",
       "stars": 0,
       "source": "topic",
@@ -984,6 +968,7 @@
         "osy-completes-osysharp-mail-receiving"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0",
@@ -992,7 +977,7 @@
         "0.4.1",
         "0.4.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Conversations.Sms",
@@ -1166,18 +1151,19 @@
       "repository": "osysharp/guardianship",
       "description": "Osysharp.Guardianship \u2014 an Osy# package. who acts for whom: a child added by their guardian as an account they cannot sign in to yet, a second guardian invited by address, standings (acts for them, kept informed, ended) that change by themselves when the child comes of age, consents the guardian gives on the child\u0027s behalf against versioned wording, emergency contacts and the people who may collect them, care notes for staff on site \u2014 and one policy, Guardianship.ActsForDependant, for an app\u0027s own rules.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Guardianship@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.4.0",
         "0.3.0",
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0",
+      "minPlatform": "0.28.1",
       "exports": [
         "policy Guardianship.ActsForDependant",
         "policy Guardianship.ActsForSomeone",
@@ -1355,11 +1341,12 @@
       "repository": "osysharp/invitations",
       "description": "Osysharp.Invitations \u2014 an Osy# package. invite a person by address with their role (and organisation) fixed when it is sent \u2014 mailed, reminded, expiring, revocable and resendable as a durable run; answered only by the invited address: a newcomer through a single-use mailed link, an existing account only once fully signed in (its second step included) and with that address proven.",
       "availability": "Published",
-      "version": "2.7.0",
+      "version": "2.8.0",
       "use": "use Osysharp.Invitations@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.8.0",
         "2.7.0",
         "2.6.0",
         "2.5.0",
@@ -1376,7 +1363,7 @@
         "0.3.0",
         "0.2.0"
       ],
-      "minPlatform": "0.28.0",
+      "minPlatform": "0.28.1",
       "exports": [
         "AcceptInvitation",
         "AcceptInvitationById",
@@ -1808,11 +1795,12 @@
       "repository": "osysharp/mail",
       "description": "Osysharp.Mail \u2014 an Osy# package. mail an app sends \u2014 one message shape, a pluggable sender, an outbox that delivers after the commit and holds mail when there is no sender; connected mailboxes it sends from (and, with Osysharp.Mail.Receiving, reads); MIME parsing and reply extraction.",
       "availability": "Published",
-      "version": "0.16.0",
-      "use": "use Osysharp.Mail@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Mail@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.0.0",
         "0.16.0",
         "0.15.0",
         "0.14.0",
@@ -1824,106 +1812,80 @@
         "0.10.0",
         "0.9.0"
       ],
-      "minPlatform": "0.28.0",
-      "exports": [
-        "AddressPart",
-        "Addresses",
-        "BeforeQuoteMarkup",
-        "Decided",
-        "EraseMailTo",
-        "ForgetSent",
-        "ForgetSentMail",
-        "IsAddress",
-        "IsAttribution",
-        "IsOriginalMessageMark",
-        "IsOutlookHeaderBlock",
-        "IsSignatureMark",
-        "MailboxAt",
-        "MessageOf",
-        "NewMessageId",
-        "ParseMail",
-        "PlainTextOf",
-        "RawOf",
-        "RecordMailDelivery",
-        "ReplyTo",
-        "RetryWaitOf",
-        "SendMail",
-        "SendRendered",
-        "SplitReply",
-        "SplitText",
-        "UndeliveredSentence",
-        "UndeliveredTo",
-        "WithoutTrailingAttribution"
-      ]
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Mail.Gmail",
       "repository": "osysharp/mail",
       "description": "Osysharp.Mail.Gmail \u2014 an Osy# package. a Gmail / Google Workspace inbox as a mailbox for Osysharp.Mail \u2014 new mail pushed through Cloud Pub/Sub (polled without), replies sent from it, threaded.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Mail.Gmail@1 { egress \u0022oauth2.googleapis.com\u0022; egress \u0022gmail.googleapis.com\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "gmail",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.3.0",
         "0.2.2",
         "0.2.1",
         "0.2.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Mail.Imap",
       "repository": "osysharp/mail",
       "description": "Osysharp.Mail.Imap \u2014 an Osy# package. any IMAP mailbox as a mailbox for Osysharp.Mail \u2014 new mail read over IMAP, replies sent over SMTP, threaded.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Mail.Imap@1;",
       "stars": 0,
       "source": "topic",
       "folder": "imap",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.3.0",
         "0.2.2",
         "0.2.1",
         "0.2.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Mail.Microsoft365",
       "repository": "osysharp/mail",
       "description": "Osysharp.Mail.Microsoft365 \u2014 an Osy# package. a Microsoft 365 mailbox as a mailbox for Osysharp.Mail \u2014 new mail polled through Graph, replies sent from it, threaded.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Mail.Microsoft365@1 { egress \u0022login.microsoftonline.com\u0022; egress \u0022graph.microsoft.com\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "microsoft365",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.3.0",
         "0.2.2",
         "0.2.1",
         "0.2.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Mail.Receiving",
       "repository": "osysharp/mail",
       "description": "Osysharp.Mail.Receiving \u2014 an Osy# package. watched mailboxes \u2014 new mail pushed (Gmail via Pub/Sub, Microsoft 365 via Graph) with a half-hourly safety net, or polled; each message kept once with its original, handed to the app\u0027s receiver after the commit, retried, failed with its reason, erasable by sender; and the settings page for whoever manages them.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Mail.Receiving@1;",
       "stars": 0,
       "source": "topic",
       "folder": "receiving",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.7.0",
         "0.6.0",
@@ -1932,19 +1894,20 @@
         "0.5.0",
         "0.4.1"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Mail.Resend",
       "repository": "osysharp/mail",
       "description": "Osysharp.Mail.Resend \u2014 an Osy# package. Resend as a sender for Osysharp.Mail \u2014 threading headers and attachments included.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.Mail.Resend@1 { egress \u0022api.resend.com\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "resend",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.2.1",
@@ -1952,7 +1915,7 @@
         "0.1.1",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.MailingLists",
@@ -2135,11 +2098,12 @@
       "repository": "osysharp/notifications",
       "description": "Osysharp.Notifications \u2014 an Osy# package. telling a person something needs them \u2014 a bell with a live count and a list (read and unread, mark all read), a push to their phone or browser at once (Web Push, VAPID) and a daily mail digest of what they have not seen or a mention mailed at once (their own choices, in their own language), delivered durably after the commit, deduplicated while unread, and never about a record the recipient may not read under their own security.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.Notifications@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.5.0",
         "1.4.0",
@@ -2151,7 +2115,7 @@
         "1.1.0",
         "1.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.OfferSales",
@@ -2261,11 +2225,12 @@
       "repository": "osysharp/organizations",
       "description": "Osysharp.Organizations \u2014 an Osy# package. customer companies and internal teams: who belongs to which, roles held within one organisation (the app\u0027s own roles, scoped), mail domains that put a newcomer with a PROVEN address in the right company, taking a person out (or leaving) \u2014 recorded, mailed, the last owner kept \u2014 and membership rows that remember their source and external id so single sign-on and SCIM can keep them in step.",
       "availability": "Published",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "use": "use Osysharp.Organizations@0;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "0.12.0",
         "0.11.0",
         "0.10.0",
         "0.9.0",
@@ -2276,7 +2241,7 @@
         "0.4.1",
         "0.4.0"
       ],
-      "minPlatform": "0.24.0",
+      "minPlatform": "0.28.1",
       "exports": [
         "AddDomain",
         "ApplyRemoval",
@@ -2480,11 +2445,12 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy \u2014 an Osy# package. what the app holds about a person and why it may keep it \u2014 a versioned holder contract every kit implements, categories with a retention basis and a period the tenant sets within declared limits (with jurisdiction presets and a fiscal-year-aware end date), requests that plan erase / keep restricted until a date / blocked per category and run as a workflow, a response that says what was erased and what was kept and why, an access and portability export, and a daily purge.",
       "availability": "Published",
-      "version": "0.17.0",
+      "version": "0.18.0",
       "use": "use Osysharp.Privacy@0;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "0.18.0",
         "0.17.0",
         "0.16.0",
         "0.15.0",
@@ -2494,7 +2460,7 @@
         "0.11.0",
         "0.10.0"
       ],
-      "minPlatform": "0.24.0",
+      "minPlatform": "0.28.1",
       "exports": [
         "AddressProofs",
         "AllCategories",
@@ -2776,8 +2742,7 @@
       "versions": [
         "2.2.0",
         "2.1.0",
-        "2.0.0",
-        "1.1.0"
+        "2.0.0"
       ],
       "minPlatform": "0.27.1"
     },
@@ -2798,8 +2763,7 @@
       "versions": [
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.2.0"
+        "1.0.0"
       ],
       "minPlatform": "0.28.0"
     },
@@ -2849,7 +2813,7 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.MailReceiving \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Mail.Receiving \u2014 the mail a person sent to the app\u0027s watched mailboxes, as it arrived, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.MailReceiving@1;",
       "stars": 0,
       "source": "topic",
@@ -2859,12 +2823,13 @@
         "osy-completes-osysharp-mail-receiving"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.3.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Privacy.Memberships",
@@ -3309,17 +3274,18 @@
       "repository": "osysharp/satisfactionsurveys",
       "description": "Osysharp.SatisfactionSurveys \u2014 an Osy# package. asking the person a piece of work served how it went \u2014 one good-or-bad answer and an optional comment per subject and person (held by the database), answered from a mail link with no account or signed in on the app\u0027s page, changeable for a while, applied durably after the commit, and read back as a summary: answered, good, week by week, recent comments.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.SatisfactionSurveys@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.7.0",
         "0.6.0",
         "0.5.2"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Seo",
@@ -4624,11 +4590,12 @@
       "repository": "osysharp/useraccounts",
       "description": "Osysharp.UserAccounts \u2014 an Osy# package. sign-in (password, or a provider such as Google or GitHub, linked from the account page), sign-up, password reset and change, verified address change (one the desk can start, confirmed from the new address) and verification, an address proven by a mailed link or code, two-step sign-in with an authenticator app and recovery codes, passkeys (several per account, to sign in with no password and no code, and to turn password sign-in off), a phone number for calls (any number, never texted) or for texts (proven by a texted code \u2014 to sign in with, or as an optional second step), and accounts made for somebody who never signs in (a child, a walk-in) by whoever the app names, given an address later \u2014 with pages \u2014 on Osysharp.Identity. Staff are given their roles with Osysharp.UserManagement.",
       "availability": "Published",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "use": "use Osysharp.UserAccounts@3;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "3.1.0",
         "3.0.0",
         "2.5.0",
         "2.4.0",
@@ -4652,7 +4619,7 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.28.0",
+      "minPlatform": "0.28.1",
       "exports": [
         "AddPasskey",
         "AddressMailProblems",
@@ -4689,11 +4656,12 @@
       "repository": "osysharp/usermanagement",
       "description": "Osysharp.UserManagement \u2014 an Osy# package. the user manager: a searchable people list (roles, two-step sign-in, last sign-in, sessions), and audited access changes \u2014 grant and revoke the app\u0027s roles, deactivate and reactivate, reset a lost second factor, sign out everywhere, and the same within an organisation; API keys issued once and revoked at once, and integrations \u2014 programs that work under their own name with keys and a role and can never sign in \u2014 each one a record of who changed whose access, when and why, made only by the app\u0027s people managers.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.UserManagement@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.19.0",
@@ -4709,7 +4677,7 @@
         "0.7.0",
         "0.6.3"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Warehouses.Databricks",
