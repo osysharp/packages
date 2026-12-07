@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T09:34:13.036176+00:00",
+  "generated": "2026-12-07T10:01:04.269063+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -595,23 +595,6 @@
       "minPlatform": "0.27.0"
     },
     {
-      "name": "Osysharp.Brand",
-      "repository": "osysharp/brand",
-      "description": "Osysharp.Brand \u2014 an Osy# package. the Osyrin brand: a violet-and-plum theme in light and dark, the # in a ring as a mark, the wordmark, a header band for a product\u0027s name and context, and Inter.",
-      "availability": "Published",
-      "version": "0.4.0",
-      "use": "use Osysharp.Brand@0;",
-      "stars": 0,
-      "source": "topic",
-      "versions": [
-        "0.4.0",
-        "0.3.0",
-        "0.2.0",
-        "0.1.0"
-      ],
-      "minPlatform": "0.27.0"
-    },
-    {
       "name": "Osysharp.Carriers.PostNord",
       "repository": "osysharp/carriers",
       "description": "Osysharp.Carriers.PostNord \u2014 an Osy# package. PostNord parcels \u2014 booking with a PDF label, track \u0026 trace, service points, and a delivery provider.",
@@ -1041,17 +1024,18 @@
       "repository": "osysharp/customfields",
       "description": "Osysharp.CustomFields \u2014 an Osy# package. fields an app\u0027s admins add to its records without a release \u2014 text, numbers, yes or no, a choice, a date; required or optional; asked of outside people or kept for the team \u2014 on forms with conditions, every answer checked on the server and held to its kind on every write; each kind of record declares its own field and value types, so a value\u0027s security is its record\u0027s; with the question controls, the in-place editor for a record\u0027s fields, and the settings sections to define fields and forms.",
       "availability": "Published",
-      "version": "3.0.0",
-      "use": "use Osysharp.CustomFields@3;",
+      "version": "4.0.0",
+      "use": "use Osysharp.CustomFields@4;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "4.0.0",
         "3.0.0",
         "2.0.0",
         "1.0.0",
         "0.3.2"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.28.1"
     },
     {
       "name": "Osysharp.Diagrams",
