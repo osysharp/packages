@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:22:05.155845+00:00",
+  "generated": "2026-12-09T19:27:11.53172+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -2450,152 +2450,28 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy \u2014 an Osy# package. what the app holds about a person and why it may keep it \u2014 a versioned holder contract every kit implements, categories with a retention basis and a period the tenant sets within declared limits (with jurisdiction presets and a fiscal-year-aware end date), requests that plan erase / keep restricted until a date / blocked per category and run as a workflow, a response that says what was erased and what was kept and why, an access and portability export, and a daily purge.",
       "availability": "Published",
-      "version": "0.18.0",
-      "use": "use Osysharp.Privacy@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Privacy@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.0.0",
         "0.18.0",
         "0.17.0",
         "0.16.0",
         "0.15.0",
         "0.14.0",
         "0.13.0",
-        "0.12.0",
-        "0.11.0",
-        "0.10.0"
+        "0.12.0"
       ],
-      "minPlatform": "0.28.1",
-      "exports": [
-        "AddressProofs",
-        "AllCategories",
-        "ApplyPreset",
-        "ApproveRequest",
-        "AskAboutAnAddress",
-        "AskAboutAnAddressWithProof",
-        "AskAboutMe",
-        "AskWithNoAccount",
-        "AskWithProof",
-        "AskedFor",
-        "AsksWithNoAccountFrom",
-        "CanAskForMyself",
-        "CanAskWithoutAnAccount",
-        "CaseHoldOf",
-        "CaseHoldShown",
-        "CategoryOf",
-        "ComplaintsGoTo",
-        "ConfirmAnAddress",
-        "ConfirmCategory",
-        "ConfirmHoldLift",
-        "ConfirmItIsMe",
-        "ControllerByTheApp",
-        "ControllerName",
-        "CountMarks",
-        "Covers",
-        "DeclarationProblems",
-        "ExportDays",
-        "ExportOf",
-        "ExportReady",
-        "ExtendRequest",
-        "FactsOf",
-        "FetchExportByLink",
-        "FetchMyExport",
-        "FetchMyExportById",
-        "FileRequest",
-        "ForgetMarks",
-        "ForgetMarksOn",
-        "FromPhrase",
-        "HeldCaseRows",
-        "HeldOf",
-        "HeldSentence",
-        "HeldWords",
-        "HoldLiftNeedsSecondPerson",
-        "HoldLiftNow",
-        "HoldReviewOf",
-        "HoldReviewTitle",
-        "HoldReviewWithin",
-        "HoldRows",
-        "Holders",
-        "HoldsInForce",
-        "HowLongWords",
-        "InTheCopy",
-        "IsCaseHeld",
-        "IsEmptyJson",
-        "IsHeld",
-        "IsHoldReview",
-        "IsKept",
-        "IsKeyHeld",
-        "IsMarkedHeld",
-        "IsWaiting",
-        "KeepHolding",
-        "KeepOnCompellingGrounds",
-        "KeepUntil",
-        "KeptOf",
-        "KeptThrough",
-        "KeysOf",
-        "LiftHold",
-        "LinksOf",
-        "MailToCount",
-        "MarkAbout",
-        "MarkedAccountsOf",
-        "MarkedRows",
-        "MarksOf",
-        "MyRequestRows",
-        "MyRequests",
-        "MySubject",
-        "NoSelfService",
-        "PeriodWords",
-        "PlaceCaseHold",
-        "PlaceHold",
-        "PlanRequest",
-        "PlanReviewNow",
-        "PresetChanges",
-        "ProofLasts",
-        "Proofs",
-        "ProveAnAddress",
-        "ProveItIsMe",
-        "PurgeNow",
-        "Reach",
-        "ReadableExportOf",
-        "ReadablePathOf",
-        "RecheckWaiting",
-        "RecordsOfProcessing",
-        "ResponseFor",
-        "RetentionLimitRefusal",
-        "RetentionOf",
-        "RetentionPresets",
-        "RetentionRefusal",
-        "RetentionRows",
-        "RetentionSentence",
-        "RetryRequest",
-        "ReviewHold",
-        "RowsAbout",
-        "RunPlan",
-        "SetRetention",
-        "StandsFor",
-        "StartDailyPurge",
-        "StartOfDay",
-        "StartOfPeriod",
-        "StatutoryDue",
-        "SubjectOf",
-        "SubjectOfAccount",
-        "SubjectOfHold",
-        "TitleOf",
-        "UnconfirmedCategories",
-        "WhatACopyIs",
-        "WhatAMoveIs",
-        "WhatAskingDoes",
-        "WhatWeKeep",
-        "WhatWeKeepAboutMe",
-        "WriteExport"
-      ]
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Agents",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Agents \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Agents \u2014 what the app\u0027s AI agents did for a person and about a person: found by the account it was for and by what the app marked it as about, in their copy of their data, kept out of use on request, erased on request while every record\u0027s hash chain still verifies, its content gone after a month and the record after seven for everybody, with legal holds honoured.",
       "availability": "Published",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "use": "use Osysharp.Privacy.Agents@3;",
       "stars": 0,
       "source": "topic",
@@ -2605,22 +2481,21 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.3.0",
         "3.2.0",
         "3.1.0",
         "3.0.0",
         "2.1.0",
-        "2.0.0",
-        "1.2.0",
-        "1.1.0"
+        "2.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Agents.HumanRequests",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Agents.HumanRequests \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Agents.HumanRequests \u2014 the inbox items a person handed to an AI agent: in their copy of their data, and taken off them when they ask to be erased, once every item has come back; that it was handed over, to which agent and how it came back stay",
       "availability": "Published",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "use": "use Osysharp.Privacy.Agents.HumanRequests@3;",
       "stars": 0,
       "source": "topic",
@@ -2630,20 +2505,20 @@
         "osy-completes-osysharp-agents-humanrequests"
       ],
       "versions": [
+        "3.3.0",
         "3.2.0",
         "3.1.0",
         "3.0.0",
-        "2.0.0",
-        "1.1.0"
+        "2.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Assignments",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Assignments \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Assignments \u2014 the people on an assignment (found by account) and the person an assignment is about (found by what the app marked): in their copy of their data, kept out of use on request, and erased on request while the assignment, its criteria and how it ended stay \u2014 a colleague reads as somebody no longer here, the person it was about as a former customer; an assignment about somebody loses its words two years after it closed, with legal holds honoured.",
       "availability": "Published",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "use": "use Osysharp.Privacy.Assignments@2;",
       "stars": 0,
       "source": "topic",
@@ -2653,23 +2528,22 @@
         "osy-completes-osysharp-assignments"
       ],
       "versions": [
+        "2.4.0",
         "2.3.0",
         "2.2.0",
         "2.1.0",
         "2.0.0",
         "1.4.0",
-        "1.3.0",
-        "1.2.0",
-        "1.1.0"
+        "1.3.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.ClassBookings",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.ClassBookings \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.ClassBookings \u2014 the places a person booked or waited for, their attendance, late cancellations and no-shows: counted, in their copy of their data, and erased when they ask, a place they still held passing to the next person waiting.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.ClassBookings@1;",
       "stars": 0,
       "source": "topic",
@@ -2679,19 +2553,19 @@
         "osy-completes-osysharp-classbookings"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.2.0"
+        "1.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Conversations",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Conversations \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Conversations \u2014 complaints kept RESTRICTED for legal claims \u2014 read only for a claim, every read logged \u2014 while the rest of a person\u0027s conversations, their contact points and the redacted copies are erased on request, a daily purge that ends every conversation\u0027s period, the app\u0027s own say on which conversations concern a claim, and a person with no account proving their address to ask for themselves.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.Conversations@1;",
       "stars": 0,
       "source": "topic",
@@ -2701,19 +2575,20 @@
         "osy-completes-osysharp-conversations"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.8.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Guardianship",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Guardianship \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Guardianship \u2014 who looks after a person and whom they look after, their date of birth and care notes (special-category data), the consents answered for them, their emergency contacts and the invitations to their address: counted, in their copy of their data, and erased when they ask.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.Guardianship@1;",
       "stars": 0,
       "source": "topic",
@@ -2723,19 +2598,19 @@
         "osy-completes-osysharp-guardianship"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.2.0"
+        "1.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.HumanRequests",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.HumanRequests \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.HumanRequests \u2014 the requests put to a person (by account, or by the address a link was sent to) and the requests marked as about them: in their copy of their data with what they were asked and answered, kept out of use, and erased when they ask \u2014 the request left standing with how it ended, and a process run that told it told again without them",
       "availability": "Published",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "use": "use Osysharp.Privacy.HumanRequests@2;",
       "stars": 0,
       "source": "topic",
@@ -2745,18 +2620,19 @@
         "osy-completes-osysharp-humanrequests"
       ],
       "versions": [
+        "2.3.0",
         "2.2.0",
         "2.1.0",
         "2.0.0"
       ],
-      "minPlatform": "0.27.1"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.IncidentReports",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.IncidentReports \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.IncidentReports \u2014 the reports a person filed, the reports naming them with their injury, care and statement, and what they were told about an incident: special-category data kept on a legal obligation, counted, in their copy of their data, and erased from the record once its period ends.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.IncidentReports@1;",
       "stars": 0,
       "source": "topic",
@@ -2766,18 +2642,19 @@
         "osy-completes-osysharp-incidentreports"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.KnowledgeBase",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.KnowledgeBase \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.KnowledgeBase \u2014 the articles and versions a person wrote or published and the review steps they took, found by their account, in their copy of their data, their review notes kept restricted on request, and their name taken off everything when they ask to be erased while the articles stay.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Privacy.KnowledgeBase@1;",
       "stars": 0,
       "source": "topic",
@@ -2787,17 +2664,17 @@
         "osy-completes-osysharp-knowledgebase"
       ],
       "versions": [
-        "1.0.0",
-        "0.2.0"
+        "1.1.0",
+        "1.0.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Llm",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Llm \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Llm\u0027s meter \u2014 the AI model calls made for a person: found by their account, in their copy of their data, kept out of use on request, taken off the meter when they ask to be erased or after thirteen months while what the calls cost stays counted, with legal holds honoured.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.Privacy.Llm@2;",
       "stars": 0,
       "source": "topic",
@@ -2807,18 +2684,18 @@
         "osy-completes-osysharp-llm"
       ],
       "versions": [
+        "2.1.0",
         "2.0.0",
-        "1.2.0",
-        "1.1.0"
+        "1.2.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.MailReceiving",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.MailReceiving \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Mail.Receiving \u2014 the mail a person sent to the app\u0027s watched mailboxes, as it arrived, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.MailReceiving@1;",
       "stars": 0,
       "source": "topic",
@@ -2828,20 +2705,20 @@
         "osy-completes-osysharp-mail-receiving"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.3.0"
+        "1.0.0"
       ],
-      "minPlatform": "0.28.1"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Memberships",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Memberships \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Memberships \u2014 a person\u0027s memberships, who else they let in, every change and every visit, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.Memberships@1;",
       "stars": 0,
       "source": "topic",
@@ -2851,19 +2728,19 @@
         "osy-completes-osysharp-memberships"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.2.0"
+        "1.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Notifications",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Notifications \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Notifications \u2014 a person\u0027s notifications, their preferences and the browsers they allowed to notify them, found by their account, in their copy of their data, kept restricted on request and erased when they ask.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.Notifications@1;",
       "stars": 0,
       "source": "topic",
@@ -2873,20 +2750,20 @@
         "osy-completes-osysharp-notifications"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0",
-        "0.4.0",
-        "0.3.0"
+        "0.4.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.OfferSales",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.OfferSales \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.OfferSales \u2014 the purchases a person made or had made for them, how they were paid and what was refunded: kept on the books\u0027 legal obligation, counted, in their copy of their data, and erased when that ends.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Privacy.OfferSales@1;",
       "stars": 0,
       "source": "topic",
@@ -2896,17 +2773,17 @@
         "osy-completes-osysharp-offersales"
       ],
       "versions": [
-        "1.0.0",
-        "0.2.0"
+        "1.1.0",
+        "1.0.0"
       ],
-      "minPlatform": "0.25.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.PrepaidCredits",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.PrepaidCredits \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.PrepaidCredits \u2014 a person\u0027s packs, what they used them for and every change to them, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.PrepaidCredits@1;",
       "stars": 0,
       "source": "topic",
@@ -2916,19 +2793,19 @@
         "osy-completes-osysharp-prepaidcredits"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.2.0"
+        "1.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Qualifications",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Qualifications \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Qualifications \u2014 the qualifications a person holds, what they signed and on which text, and the evidence files, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.Qualifications@1;",
       "stars": 0,
       "source": "topic",
@@ -2938,19 +2815,19 @@
         "osy-completes-osysharp-qualifications"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.2.0"
+        "1.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.SatisfactionSurveys",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.SatisfactionSurveys \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.SatisfactionSurveys \u2014 a person\u0027s questions and answers about how it went, found by their account or a proven address, in their copy of their data, kept restricted on request and erased when they ask.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.SatisfactionSurveys@1;",
       "stars": 0,
       "source": "topic",
@@ -2960,19 +2837,19 @@
         "osy-completes-osysharp-satisfactionsurveys"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.3.0"
+        "1.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.ShiftScheduling",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.ShiftScheduling \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.ShiftScheduling \u2014 a person\u0027s shifts, time off, the hours they are not free and their cover requests, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Privacy.ShiftScheduling@1;",
       "stars": 0,
       "source": "topic",
@@ -2982,17 +2859,17 @@
         "osy-completes-osysharp-shiftscheduling"
       ],
       "versions": [
-        "1.0.0",
-        "0.2.0"
+        "1.1.0",
+        "1.0.0"
       ],
-      "minPlatform": "0.25.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.Sms",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Sms \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Sms \u2014 the texts the app sent a person, found by their number, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.Sms@1;",
       "stars": 0,
       "source": "topic",
@@ -3002,19 +2879,19 @@
         "osy-completes-osysharp-sms"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.3.0"
+        "1.0.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.UserAccounts",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.UserAccounts \u2014 an Osy# package. Osysharp.Privacy\u0027s part for Osysharp.UserAccounts \u2014 the step-up for self-service requests (a code to the account\u0027s own address, typed back, spent once by the request\u0027s run), and accounts made for somebody who never signs in: in their guardian\u0027s copy of their data, and erased with the person they were made for.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.UserAccounts@1;",
       "stars": 0,
       "source": "topic",
@@ -3024,21 +2901,21 @@
         "osy-completes-osysharp-useraccounts"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.7.0",
-        "0.6.0",
-        "0.5.0"
+        "0.6.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Privacy.WorkRepositories",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.WorkRepositories \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.WorkRepositories \u2014 the items of an assignment\u0027s repository that are about a person (found by what the app marked, or by the assignment they belong to) and what a person contributed (found by account): in their copy of their data, kept out of use on request, erased on request while each item keeps its place in the record, and each kind erased for everybody when its own period ends \u2014 the app\u0027s rule per kind as a category the tenant can change, with legal holds honoured.",
       "availability": "Published",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "use": "use Osysharp.Privacy.WorkRepositories@2;",
       "stars": 0,
       "source": "topic",
@@ -3048,16 +2925,16 @@
         "osy-completes-osysharp-workrepositories"
       ],
       "versions": [
+        "2.4.0",
         "2.3.0",
         "2.2.0",
         "2.1.0",
         "2.0.0",
         "1.4.0",
         "1.3.0",
-        "1.2.0",
-        "1.1.0"
+        "1.2.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.ProblemReports",
