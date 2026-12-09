@@ -1,16 +1,17 @@
 {
-  "generated": "2026-12-07T16:09:12.903687+00:00",
+  "generated": "2026-12-09T04:04:10.869552+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents \u2014 an Osy# package. AI agents as typed classes: skills with a typed input and a checked, typed result; tools that are the app\u0027s own actions, run as the agent and never past the person it works for; a hard budget per piece of work; a receipt and a tamper-evident record of every step; a gate that says what it does alone, what it proposes to a person first and what it never does; a ladder of help \u2014 a more capable model first, then a person, whom the work waits for; corrections people make of its work, drawn into instructions that reach it only once a person has made them active, in numbered sets a piece of work records and an agent can be put back to; and handing typed pieces of its work on to other agents \u2014 several at once \u2014 each with its own receipt under the one that handed it on, done for the same person, never doing alone what any piece of work above it must propose, and spending out of what is left above it; and handing work outside the app \u2014 to a build host the app names \u2014 answered back over six calls (agents.delegation/1) by the host that claimed it and nobody else, watched for going quiet, timed out, its files and spend recorded on the work \u2014 and from one of an agent\u0027s own tools, which answers at once that the work is pending: the agent goes on or waits for it, holding nothing, reads what comes back as data and never as an instruction, and may look at it, wait longer, start it again or call it off.",
       "availability": "Published",
-      "version": "4.2.0",
+      "version": "4.3.0",
       "use": "use Osysharp.Agents@4;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "4.3.0",
         "4.2.0",
         "4.1.0",
         "4.0.0",
@@ -48,7 +49,7 @@
         "1.8.1",
         "1.6.0"
       ],
-      "minPlatform": "0.28.1",
+      "minPlatform": "0.29.0",
       "exports": [
         "ActivateAgentInstruction",
         "ActiveOf",
@@ -215,7 +216,7 @@
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.HumanRequests \u2014 an Osy# package. an agent\u0027s proposals and questions as requests in the work queue of the person they are for: the proposal shown as the exact call, why, and what the agent had looked at; approve, reject with a reason, or approve and let it do this alone from now on; the answer carried back to the waiting work; an inbox item handed to an agent and taken back; work an agent gave up on put to its sponsor; and the tree of a piece of agent work on its page \u2014 who is doing what, where each piece stands, whom it waits for and what it cost.",
       "availability": "Published",
-      "version": "5.1.0",
+      "version": "5.2.0",
       "use": "use Osysharp.Agents.HumanRequests@5;",
       "stars": 0,
       "source": "topic",
@@ -225,6 +226,7 @@
         "osy-completes-osysharp-humanrequests"
       ],
       "versions": [
+        "5.2.0",
         "5.1.0",
         "5.0.0",
         "2.3.0",
@@ -235,7 +237,7 @@
         "1.4.0",
         "1.3.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.0"
     },
     {
       "name": "Osysharp.Agents.Inspector",
@@ -265,12 +267,13 @@
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Management \u2014 an Osy# package. the screens a person runs an app\u0027s AI agents from: every agent with who answers for it, what it does alone, proposes and never does, its skills, the specialists it hands work to, what it has spent of its limits, how often people corrected it, and Pause and Resume with the reason; all the agents\u0027 work, filtered by agent, state, person, time and what it was charged to, each piece with its tree, what it waits for, its steps and Stop; everybody the agents are waiting on, for how long; every standing rule with who gave it, how often it has been used and Take back; what was spent by agent, skill, person and charge against each limit, and what a limit stopped; and who may do what.",
       "availability": "Published",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "use": "use Osysharp.Agents.Management@3;",
       "stars": 0,
       "source": "topic",
       "folder": "management",
       "versions": [
+        "3.5.0",
         "3.4.0",
         "3.3.0",
         "3.2.0",
@@ -280,7 +283,7 @@
         "2.0.0",
         "1.2.0"
       ],
-      "minPlatform": "0.28.0",
+      "minPlatform": "0.29.0",
       "exports": [
         "Admitted",
         "AgentHref",
@@ -592,6 +595,23 @@
         "1.2.0",
         "1.1.0",
         "1.0.2"
+      ],
+      "minPlatform": "0.27.0"
+    },
+    {
+      "name": "Osysharp.Brand",
+      "repository": "osysharp/brand",
+      "description": "Osysharp.Brand \u2014 an Osy# package. the Osyrin brand: a violet-and-plum theme in light and dark, the # in a ring as a mark, the wordmark, a header band for a product\u0027s name and context, and Inter.",
+      "availability": "Published",
+      "version": "0.4.0",
+      "use": "use Osysharp.Brand@0;",
+      "stars": 0,
+      "source": "topic",
+      "versions": [
+        "0.4.0",
+        "0.3.0",
+        "0.2.0",
+        "0.1.0"
       ],
       "minPlatform": "0.27.0"
     },
@@ -1026,11 +1046,12 @@
       "repository": "osysharp/customfields",
       "description": "Osysharp.CustomFields \u2014 an Osy# package. fields an app\u0027s admins add to its records without a release \u2014 text, numbers, yes or no, a choice, a date; required or optional; asked of outside people or kept for the team \u2014 on forms with conditions, every answer checked on the server and held to its kind on every write; each kind of record declares its own field and value types, so a value\u0027s security is its record\u0027s; with the question controls, the in-place editor for a record\u0027s fields, and the settings sections to define fields and forms.",
       "availability": "Published",
-      "version": "4.1.0",
+      "version": "4.2.0",
       "use": "use Osysharp.CustomFields@4;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "4.2.0",
         "4.1.0",
         "4.0.0",
         "3.0.0",
@@ -1038,7 +1059,7 @@
         "1.0.0",
         "0.3.2"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.0"
     },
     {
       "name": "Osysharp.Diagrams",
@@ -1795,11 +1816,12 @@
       "repository": "osysharp/mail",
       "description": "Osysharp.Mail \u2014 an Osy# package. mail an app sends \u2014 one message shape, a pluggable sender, an outbox that delivers after the commit and holds mail when there is no sender; connected mailboxes it sends from (and, with Osysharp.Mail.Receiving, reads); MIME parsing and reply extraction.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Mail@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.16.0",
         "0.15.0",
@@ -1812,7 +1834,7 @@
         "0.10.0",
         "0.9.0"
       ],
-      "minPlatform": "0.28.1"
+      "minPlatform": "0.29.0"
     },
     {
       "name": "Osysharp.Mail.Gmail",
