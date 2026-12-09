@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T19:27:11.53172+00:00",
+  "generated": "2026-12-09T22:42:46.428375+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -722,47 +722,15 @@
       "repository": "osysharp/color",
       "description": "Osysharp.Color \u2014 an Osy# package. colour maths \u2014 hex and OKLCH, WCAG contrast, readable-on, mixing, and palettes (light and dark) suggested from one base colour.",
       "availability": "Published",
-      "version": "0.2.0",
-      "use": "use Osysharp.Color@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Color@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.0.0",
         "0.2.0"
       ],
-      "minPlatform": "0.14.0",
-      "exports": [
-        "Checked",
-        "Clamp01",
-        "ContrastRatio",
-        "ContrastText",
-        "CubeRoot",
-        "FromLinear",
-        "FromOklch",
-        "HexDigit",
-        "InkOn",
-        "IsDark",
-        "IsHexColor",
-        "IsReadable",
-        "LinearOf",
-        "LinearOfHex",
-        "Luminance",
-        "LuminanceOf",
-        "Mix",
-        "ModeOf",
-        "NormalizeHex",
-        "PassesAA",
-        "RatioOf",
-        "ReadableOn",
-        "Rotated",
-        "ShownLinear",
-        "Shows",
-        "SuggestPalettes",
-        "ToLinear",
-        "ToOklch",
-        "TwoDigits",
-        "WithChroma",
-        "WithLightness"
-      ]
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Conversations",
@@ -1664,15 +1632,16 @@
       "repository": "osysharp/loadingorbs",
       "description": "Osysharp.LoadingOrbs \u2014 an Osy# package. thinking orbs for waiting states \u2014 nine animated dotted spheres (searching, composing, weaving\u2026) in pure Osy#, themed by tokens.",
       "availability": "Published",
-      "version": "0.2.0",
-      "use": "use Osysharp.LoadingOrbs@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.LoadingOrbs@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.0.0",
         "0.2.0",
         "0.1.1"
       ],
-      "minPlatform": "0.14.0"
+      "minPlatform": "0.29.1"
     },
     {
       "name": "Osysharp.Localization",
