@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T16:52:57.522666+00:00",
+  "generated": "2026-12-10T17:33:24.816463+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -1809,12 +1809,13 @@
       "repository": "osysharp/models",
       "description": "Osysharp.Models.Anthropic \u2014 an Osy# package. the Anthropic Messages API as a model provider for Osysharp.Llm \u2014 complete and stream, with prompt caching, tool choice and structured output.",
       "availability": "Published",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "use": "use Osysharp.Models.Anthropic@2 { egress \u0022api.anthropic.com\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "anthropic",
       "versions": [
+        "2.1.1",
         "2.1.0",
         "2.0.0",
         "1.8.0",
@@ -1830,7 +1831,7 @@
         "0.1.1",
         "0.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.2"
     },
     {
       "name": "Osysharp.Models.Gemini",
