@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T01:15:19.389514+00:00",
+  "generated": "2026-12-11T06:31:21.754551+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -2767,17 +2767,18 @@
       "repository": "osysharp/s3",
       "description": "Osysharp.S3 \u2014 an Osy# package. an app.BlobStore for S3-compatible object storage \u2014 AWS S3 and Cloudflare R2 \u2014 signed with SigV4.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.S3@2 { egress \u0022*.amazonaws.com\u0022; egress \u0022*.r2.cloudflarestorage.com\u0022; secret \u0022S3AccessKeyId\u0022; secret \u0022S3SecretAccessKey\u0022; }",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.1.0",
         "1.0.1",
         "1.0.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.29.3"
     },
     {
       "name": "Osysharp.SatisfactionSurveys",
