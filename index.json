@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T15:54:13.743039+00:00",
+  "generated": "2026-12-12T20:22:33.811455+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -3380,11 +3380,12 @@
       "repository": "osysharp/workqueues",
       "description": "Osysharp.WorkQueues \u2014 an Osy# package. work queues, who holds what, and the service levels promised on it, over any item an app derives from WorkItem \u2014 and typed links between items, of kinds the app declares \u2014 with the screens a team works it from.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.WorkQueues@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.9.0",
         "1.8.0",
@@ -3399,7 +3400,7 @@
         "1.0.0",
         "0.21.1"
       ],
-      "minPlatform": "0.29.3",
+      "minPlatform": "0.29.4",
       "exports": [
         "policy Absence.ActsFor",
         "policy MayHold"
