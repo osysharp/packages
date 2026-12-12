@@ -1,16 +1,17 @@
 {
-  "generated": "2026-12-11T18:13:00.599931+00:00",
+  "generated": "2026-12-12T02:04:31.583604+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents \u2014 an Osy# package. AI agents as typed classes: skills with a typed input and a checked, typed result; tools that are the app\u0027s own actions, run as the agent and never past the person it works for; a hard budget per piece of work; a receipt and a tamper-evident record of every step; a gate that says what it does alone, what it proposes to a person first and what it never does; a ladder of help \u2014 a more capable model first, then a person, whom the work waits for; corrections people make of its work, drawn into instructions that reach it only once a person has made them active, in numbered sets a piece of work records and an agent can be put back to; and handing typed pieces of its work on to other agents \u2014 several at once \u2014 each with its own receipt under the one that handed it on, done for the same person, never doing alone what any piece of work above it must propose, and spending out of what is left above it; and handing work outside the app \u2014 to a build host the app names \u2014 answered back over six calls (agents.delegation/1) by the host that claimed it and nobody else, watched for going quiet, timed out, its files and spend recorded on the work \u2014 and from one of an agent\u0027s own tools, which answers at once that the work is pending: the agent goes on or waits for it, holding nothing, reads what comes back as data and never as an instruction, and may look at it, wait longer, start it again or call it off.",
       "availability": "Published",
-      "version": "4.4.0",
-      "use": "use Osysharp.Agents@4;",
+      "version": "5.0.0",
+      "use": "use Osysharp.Agents@5;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "5.0.0",
         "4.4.0",
         "4.3.0",
         "4.2.0",
@@ -50,165 +51,8 @@
         "1.8.1",
         "1.6.0"
       ],
-      "minPlatform": "0.29.3",
+      "minPlatform": "0.29.4",
       "exports": [
-        "ActivateAgentInstruction",
-        "ActiveOf",
-        "AgentLimitsOf",
-        "AgentNameOf",
-        "AgentScopes",
-        "AnonymiseAgentWork",
-        "AnswerAgentQuestion",
-        "AnswerBelongsTo",
-        "AnswersDelegated",
-        "ApproveAgentProposal",
-        "ArgumentWords",
-        "ArgumentsAsRead",
-        "ArgumentsInWords",
-        "ArrivalWords",
-        "Arrivals",
-        "AskModel",
-        "Attr",
-        "AwaitProposalAnswerIn",
-        "BinaryTypeOf",
-        "BlankThatHides",
-        "Bound",
-        "BreaksALine",
-        "CallingDelegationHost",
-        "CancelDelegation",
-        "CheckedDraft",
-        "CheckedRequest",
-        "ClaimDelegation",
-        "ClippedWhy",
-        "CodePointAt",
-        "CompleteDelegation",
-        "ConsultBrief",
-        "CorrectAgentWork",
-        "CorrectAgentWorkFromOutcome",
-        "CorrectionsOf",
-        "CorrectionsOfAgent",
-        "CountedAs",
-        "DecideAgentProposal",
-        "Defanged",
-        "Definition",
-        "DelegateOutside",
-        "DelegateOutsideFor",
-        "DelegationAccount",
-        "DelegationClosed",
-        "DelegationFileTypes",
-        "DelegationScopes",
-        "DraftAgentInstruction",
-        "EffectOf",
-        "EndedBlock",
-        "EnvelopeOf",
-        "EraseAgentConversationContent",
-        "EraseAgentCorrection",
-        "EraseAgentHelp",
-        "EraseAgentInstruction",
-        "EraseAgentWorkContent",
-        "EraseStandingRulesFor",
-        "ExtendDelegation",
-        "FailDelegation",
-        "ForgetAgentConversation",
-        "ForgetAgentWork",
-        "ForgetWhoOversawAgents",
-        "ForgetWhoTaughtAgents",
-        "HandedOutside",
-        "HasEmojiForm",
-        "HearDelegationSpent",
-        "HearOutsideEnded",
-        "HearOutsideStalled",
-        "HidesHowItReads",
-        "InstructionSetHashNow",
-        "InstructionSetNumbered",
-        "InstructionSetOf",
-        "InstructionSetsOf",
-        "InstructionsOf",
-        "InstructionsOfAgent",
-        "IsDeclaredActor",
-        "IsLineBreak",
-        "IsOutsideTool",
-        "IsRequired",
-        "IsUnseen",
-        "IsUtf8Text",
-        "IsVariationSelector",
-        "KindOf",
-        "MayConsult",
-        "MayDirectDelegation",
-        "MembersOf",
-        "Micros",
-        "NameOfPrincipal",
-        "NamesThatClash",
-        "NamingSkill",
-        "NotWhatItSays",
-        "NotYoursToAnswer",
-        "OfferOutsideTools",
-        "OutsideCameBack",
-        "OutsideMoved",
-        "OutsideOfFailed",
-        "OutsideOfFinished",
-        "OutsideOfStopped",
-        "OutsideStanding",
-        "Over",
-        "OverTheBound",
-        "ParkOnOutside",
-        "PersonAnswered",
-        "PersonToAsk",
-        "ProposalFingerprint",
-        "ProposalFingerprintNow",
-        "ProposalFingerprintWith",
-        "ProposalsForMe",
-        "ProposeAgentInstruction",
-        "ProposeWhenCorrectionsRecur",
-        "QuestionsForMe",
-        "RecordDelegationSpend",
-        "RejectAgentInstruction",
-        "RejectAgentProposal",
-        "RelayAnswerToAgent",
-        "RelayNoAnswerToAgent",
-        "RelayProposalDecision",
-        "ReplyOf",
-        "ReportDelegationProgress",
-        "RequireConversationEnded",
-        "RequireDecider",
-        "RequireEnded",
-        "RequireListed",
-        "RequireShownWhole",
-        "RequireTeacher",
-        "RestartDelegation",
-        "RetireAgentInstruction",
-        "ReviseAgentInstruction",
-        "RollBackAgentInstructions",
-        "RouteWords",
-        "RunOutsideTool",
-        "ScopesOfBound",
-        "SeatChangesOf",
-        "SelectorFits",
-        "SetHashOf",
-        "SettleAgentQuestion",
-        "ShownCallOf",
-        "ShownProposal",
-        "SkillNameOf",
-        "SourcesOf",
-        "Specific",
-        "SuggestInstructionTool",
-        "SuggestedInstruction",
-        "TakeArrivals",
-        "TakeUpInstructions",
-        "ToldHeading",
-        "ToldWords",
-        "TreeOf",
-        "UnlimitedMicros",
-        "Unshown",
-        "UploadDelegationArtifact",
-        "ValueAsText",
-        "WaitWords",
-        "WaitsOnOutside",
-        "WebToolCountedAs",
-        "WhatWaitsOnThem",
-        "WithdrawAgentCorrection",
-        "WithholdAgentInstruction",
-        "Words",
         "policy AgentWorkFor.MayRecord"
       ]
     },
@@ -217,7 +61,7 @@
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.HumanRequests \u2014 an Osy# package. an agent\u0027s proposals and questions as requests in the work queue of the person they are for: the proposal shown as the exact call, why, and what the agent had looked at; approve, reject with a reason, or approve and let it do this alone from now on; the answer carried back to the waiting work; an inbox item handed to an agent and taken back; work an agent gave up on put to its sponsor; and the tree of a piece of agent work on its page \u2014 who is doing what, where each piece stands, whom it waits for and what it cost.",
       "availability": "Published",
-      "version": "5.4.0",
+      "version": "5.5.0",
       "use": "use Osysharp.Agents.HumanRequests@5;",
       "stars": 0,
       "source": "topic",
@@ -227,6 +71,7 @@
         "osy-completes-osysharp-humanrequests"
       ],
       "versions": [
+        "5.5.0",
         "5.4.0",
         "5.3.0",
         "5.2.0",
@@ -240,19 +85,20 @@
         "1.4.0",
         "1.3.0"
       ],
-      "minPlatform": "0.29.3"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Agents.Inspector",
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Inspector \u2014 an Osy# package. one page for a piece of an AI agent\u0027s work, for a person who was not there: what was asked, by whom, for whom and as which account; the brief and the result; what the agent may do alone and what it proposes; the instruction set it ran with and what has changed since; every step in order with models, reasons, arguments as a person reads them, answers, proposals and who decided, questions and answers, waits and how long; delegated work as a tree; cost per step and in all against its limit; whether the record\u0027s chain still checks; and what was erased, shown as erased. Read-only, filterable, and each step has a link.",
       "availability": "Published",
-      "version": "5.1.0",
+      "version": "5.2.0",
       "use": "use Osysharp.Agents.Inspector@5;",
       "stars": 0,
       "source": "topic",
       "folder": "inspector",
       "versions": [
+        "5.2.0",
         "5.1.0",
         "5.0.0",
         "3.2.0",
@@ -263,19 +109,20 @@
         "1.3.0",
         "1.2.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Agents.Management",
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Management \u2014 an Osy# package. the screens a person runs an app\u0027s AI agents from: every agent with who answers for it, what it does alone, proposes and never does, its skills, the specialists it hands work to, what it has spent of its limits, how often people corrected it, and Pause and Resume with the reason; all the agents\u0027 work, filtered by agent, state, person, time and what it was charged to, each piece with its tree, what it waits for, its steps and Stop; everybody the agents are waiting on, for how long; every standing rule with who gave it, how often it has been used and Take back; what was spent by agent, skill, person and charge against each limit, and what a limit stopped; and who may do what.",
       "availability": "Published",
-      "version": "3.7.0",
+      "version": "3.8.0",
       "use": "use Osysharp.Agents.Management@3;",
       "stars": 0,
       "source": "topic",
       "folder": "management",
       "versions": [
+        "3.8.0",
         "3.7.0",
         "3.6.0",
         "3.5.0",
@@ -288,7 +135,7 @@
         "2.0.0",
         "1.2.0"
       ],
-      "minPlatform": "0.29.3",
+      "minPlatform": "0.29.4",
       "exports": [
         "Admitted",
         "AgentHref",
@@ -355,7 +202,7 @@
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Processes \u2014 an Osy# package. agents inside business processes: each piece of an agent\u0027s work given in a workflow\u0027s run is told on that run \u2014 given, waiting on a person, finished, failed, called off \u2014 in the state that gave it, and opens in place as the full inspector; the work\u0027s own page says which run of which process it is a step of; a run is listed from its first agent step with nothing written in the workflow; and a table of a run\u0027s agent work with what each cost.",
       "availability": "Published",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "use": "use Osysharp.Agents.Processes@3;",
       "stars": 0,
       "source": "topic",
@@ -365,6 +212,7 @@
         "osy-completes-osysharp-processes"
       ],
       "versions": [
+        "3.4.0",
         "3.3.0",
         "3.2.0",
         "3.1.0",
@@ -375,19 +223,20 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Agents.Teaching",
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Teaching \u2014 an Osy# package. the screens people teach an AI agent on: Correct this on a piece of its work \u2014 the result, a step, a proposal \u2014 with what was wrong, what right looks like and why, and an instruction proposed from it in the same breath; and an agent\u0027s Instructions page: what is waiting to be read, what is active and since when, who decided, what each was drawn from, how much work was sent it and how often it was still corrected, with Activate, Edit, Reject, Retire and Roll back for those the app admits.",
       "availability": "Published",
-      "version": "3.1.0",
+      "version": "3.2.0",
       "use": "use Osysharp.Agents.Teaching@3;",
       "stars": 0,
       "source": "topic",
       "folder": "teaching",
       "versions": [
+        "3.2.0",
         "3.1.0",
         "3.0.0",
         "2.2.0",
@@ -395,19 +244,20 @@
         "2.0.0",
         "1.2.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Agents.Testing",
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Testing \u2014 an Osy# package. testing agents for free: a script of the model\u0027s answers turn by turn (tool calls, the result handed back, words, advice from a consulted model), and the trajectory, models and cost of a piece of work read back from its record; and a cast that scripts several agents at once, with the tree of what they handed on to each other read back.",
       "availability": "Published",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "use": "use Osysharp.Agents.Testing@2;",
       "stars": 0,
       "source": "topic",
       "folder": "testing",
       "versions": [
+        "2.5.0",
         "2.4.0",
         "2.3.0",
         "2.2.0",
@@ -415,7 +265,7 @@
         "2.0.0",
         "1.3.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Artifacts",
@@ -463,7 +313,7 @@
       "repository": "osysharp/assignments",
       "description": "Osysharp.Assignments.Agents \u2014 an Osy# package. an agent\u0027s work attached to the assignment it is for: attached under a key before the run starts, answered from its receipt when it had already finished, run again when it never reported back; its cost counted on the assignment, refused once the assignment\u0027s budget is spent; called off when the assignment is; work the agent hands on to other agents is attached to the same assignment, a piece each, and the whole is counted once.",
       "availability": "Published",
-      "version": "3.1.0",
+      "version": "3.2.0",
       "use": "use Osysharp.Assignments.Agents@3;",
       "stars": 0,
       "source": "topic",
@@ -473,6 +323,7 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.2.0",
         "3.1.0",
         "3.0.0",
         "2.2.0",
@@ -483,7 +334,7 @@
         "1.4.0",
         "1.3.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Assignments.Allocations",
@@ -2155,7 +2006,7 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Agents \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Agents \u2014 what the app\u0027s AI agents did for a person and about a person: found by the account it was for and by what the app marked it as about, in their copy of their data, kept out of use on request, erased on request while every record\u0027s hash chain still verifies, its content gone after a month and the record after seven for everybody, with legal holds honoured.",
       "availability": "Published",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "use": "use Osysharp.Privacy.Agents@3;",
       "stars": 0,
       "source": "topic",
@@ -2165,20 +2016,21 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.4.0",
         "3.3.0",
         "3.2.0",
         "3.1.0",
         "3.0.0",
         "2.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Agents.HumanRequests",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Agents.HumanRequests \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Agents.HumanRequests \u2014 the inbox items a person handed to an AI agent: in their copy of their data, and taken off them when they ask to be erased, once every item has come back; that it was handed over, to which agent and how it came back stay",
       "availability": "Published",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "use": "use Osysharp.Privacy.Agents.HumanRequests@3;",
       "stars": 0,
       "source": "topic",
@@ -2188,13 +2040,14 @@
         "osy-completes-osysharp-agents-humanrequests"
       ],
       "versions": [
+        "3.5.0",
         "3.4.0",
         "3.3.0",
         "3.2.0",
         "3.1.0",
         "3.0.0"
       ],
-      "minPlatform": "0.29.3"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Assignments",
@@ -2260,8 +2113,7 @@
         "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.8.0"
+        "1.0.0"
       ],
       "minPlatform": "0.29.2"
     },
@@ -2370,8 +2222,7 @@
       ],
       "versions": [
         "2.1.0",
-        "2.0.0",
-        "1.2.0"
+        "2.0.0"
       ],
       "minPlatform": "0.29.1"
     },
@@ -2894,8 +2745,7 @@
         "3.0.0",
         "2.0.0",
         "1.17.0",
-        "1.16.0",
-        "1.15.1"
+        "1.16.0"
       ],
       "minPlatform": "0.29.1",
       "exports": [
@@ -2916,7 +2766,7 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Agents \u2014 an Osy# package. the shop\u0027s agents: a description writer that drafts a product\u0027s description from its details when staff ask, offered in the product editor to change and save \u2014 never used by itself; it holds no tools, reads only what the asking staff member reads, is off until staff switch it on, and may spend 5 cents a draft.",
       "availability": "Published",
-      "version": "3.5.0",
+      "version": "3.6.0",
       "use": "use Osysharp.Shop.Agents@3;",
       "stars": 0,
       "source": "topic",
@@ -2926,13 +2776,14 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.6.0",
         "3.5.0",
         "3.4.0",
         "3.3.0",
         "3.2.0",
         "3.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Shop.BankIdAgeCheck",
@@ -3713,7 +3564,7 @@
       "repository": "osysharp/workrepositories",
       "description": "Osysharp.WorkRepositories.Agents \u2014 an Osy# package. an agent\u0027s findings as repository items: tools that record evidence, findings, correspondence and proposals as the agent, for whoever asked, with their source and the piece of work they were written in; tools that list and read items by reference; and the result of every piece of agent work attached to an assignment filed as an unverified finding with its receipt.",
       "availability": "Published",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "use": "use Osysharp.WorkRepositories.Agents@3;",
       "stars": 0,
       "source": "topic",
@@ -3723,6 +3574,7 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.4.0",
         "3.3.0",
         "3.2.0",
         "3.1.0",
@@ -3733,7 +3585,7 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     }
   ]
 }
