@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T23:56:04.048105+00:00",
+  "generated": "2026-12-13T00:38:07.711465+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -1567,19 +1567,20 @@
       "repository": "osysharp/models",
       "description": "Osysharp.Models.Gemini \u2014 an Osy# package. the Google Gemini API as a model provider for Osysharp.Llm \u2014 complete and stream, tools included.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.Models.Gemini@2 { egress \u0022generativelanguage.googleapis.com\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "gemini",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.1.0"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Models.OpenAi",
