@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T04:55:15.125111+00:00",
+  "generated": "2026-12-13T12:41:48.451312+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
@@ -256,7 +256,7 @@
       "repository": "osysharp/assignments",
       "description": "Osysharp.Assignments.Agents \u2014 an Osy# package. an agent\u0027s work attached to the assignment it is for: attached under a key before the run starts, answered from its receipt when it had already finished, run again when it never reported back; its cost counted on the assignment, refused once the assignment\u0027s budget is spent; called off when the assignment is; work the agent hands on to other agents is attached to the same assignment, a piece each, and the whole is counted once.",
       "availability": "Published",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "use": "use Osysharp.Assignments.Agents@3;",
       "stars": 0,
       "source": "topic",
@@ -266,6 +266,7 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.3.0",
         "3.2.0",
         "3.1.0",
         "3.0.0",
@@ -284,12 +285,13 @@
       "repository": "osysharp/assignments",
       "description": "Osysharp.Assignments.Allocations \u2014 an Osy# package. shared resources between assignments: a pool with a counted amount (stock, hours, money), claims that are held or refused so two assignments never hold the same unit, claims that wait their turn, what happens when there is less than was thought (the pool is overdrawn, each holder is told, the pool\u0027s keeper decides who gives way), and release when an assignment closes; with the pool\u0027s page and a panel on every assignment",
       "availability": "Published",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "use": "use Osysharp.Assignments.Allocations@2;",
       "stars": 0,
       "source": "topic",
       "folder": "allocations",
       "versions": [
+        "2.3.0",
         "2.2.0",
         "2.1.0",
         "2.0.0",
@@ -300,14 +302,14 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Assignments.WorkQueues",
       "repository": "osysharp/assignments",
       "description": "Osysharp.Assignments.WorkQueues \u2014 an Osy# package. what an assignment asks of people: a request put for an assignment is a piece of its work and an item in the inbox of whoever it waits on; what an agent proposes or asks while working for the assignment is attached by itself; the answer closes the work, a reminder and a missed date are on the assignment\u0027s trail; the assignment\u0027s page lists who it is waiting on, and the inbox item says which assignment it is part of.",
       "availability": "Published",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "use": "use Osysharp.Assignments.WorkQueues@2;",
       "stars": 0,
       "source": "topic",
@@ -317,6 +319,7 @@
         "osy-completes-osysharp-humanrequests"
       ],
       "versions": [
+        "2.5.0",
         "2.4.0",
         "2.3.0",
         "2.2.0",
@@ -328,7 +331,7 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.29.3"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.AuditLog",
@@ -845,7 +848,7 @@
       "repository": "osysharp/humanrequests",
       "description": "Osysharp.HumanRequests.Processes \u2014 an Osy# package. people inside business processes: each request a workflow\u0027s run puts to a person \u2014 a question, an approval, a form, a link sent to somebody outside \u2014 is told on that run in the state that put it: who was asked, that its date passed and whom it went on to, who answered and after how long, or that nobody did; and each line opens the request in place.",
       "availability": "Published",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "use": "use Osysharp.HumanRequests.Processes@2;",
       "stars": 0,
       "source": "topic",
@@ -855,6 +858,7 @@
         "osy-completes-osysharp-processes"
       ],
       "versions": [
+        "2.4.0",
         "2.3.0",
         "2.2.0",
         "2.1.0",
@@ -865,7 +869,7 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.29.3"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Identity",
@@ -1934,7 +1938,7 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Agents \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Agents \u2014 what the app\u0027s AI agents did for a person and about a person: found by the account it was for and by what the app marked it as about, in their copy of their data, kept out of use on request, erased on request while every record\u0027s hash chain still verifies, its content gone after a month and the record after seven for everybody, with legal holds honoured.",
       "availability": "Published",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "use": "use Osysharp.Privacy.Agents@3;",
       "stars": 0,
       "source": "topic",
@@ -1944,6 +1948,7 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.5.0",
         "3.4.0",
         "3.3.0",
         "3.2.0",
@@ -2130,8 +2135,7 @@
       "versions": [
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
       "minPlatform": "0.29.4"
     },
@@ -3516,7 +3520,7 @@
       "repository": "osysharp/workrepositories",
       "description": "Osysharp.WorkRepositories.Agents \u2014 an Osy# package. an agent\u0027s findings as repository items: tools that record evidence, findings, correspondence and proposals as the agent, for whoever asked, with their source and the piece of work they were written in; tools that list and read items by reference; and the result of every piece of agent work attached to an assignment filed as an unverified finding with its receipt.",
       "availability": "Published",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "use": "use Osysharp.WorkRepositories.Agents@3;",
       "stars": 0,
       "source": "topic",
@@ -3526,6 +3530,7 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.5.0",
         "3.4.0",
         "3.3.0",
         "3.2.0",
