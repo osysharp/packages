@@ -1,16 +1,17 @@
 {
-  "generated": "2026-12-13T00:38:07.711465+00:00",
+  "generated": "2026-12-13T04:55:15.125111+00:00",
   "packages": [
     {
       "name": "Osysharp.Agents",
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents \u2014 an Osy# package. AI agents as typed classes: skills with a typed input and a checked, typed result; tools that are the app\u0027s own actions, run as the agent and never past the person it works for; a hard budget per piece of work; a receipt and a tamper-evident record of every step; a gate that says what it does alone, what it proposes to a person first and what it never does; a ladder of help \u2014 a more capable model first, then a person, whom the work waits for; corrections people make of its work, drawn into instructions that reach it only once a person has made them active, in numbered sets a piece of work records and an agent can be put back to; and handing typed pieces of its work on to other agents \u2014 several at once \u2014 each with its own receipt under the one that handed it on, done for the same person, never doing alone what any piece of work above it must propose, and spending out of what is left above it; and handing work outside the app \u2014 to a build host the app names \u2014 answered back over six calls (agents.delegation/1) by the host that claimed it and nobody else, watched for going quiet, timed out, its files and spend recorded on the work \u2014 and from one of an agent\u0027s own tools, which answers at once that the work is pending: the agent goes on or waits for it, holding nothing, reads what comes back as data and never as an instruction, and may look at it, wait longer, start it again or call it off.",
       "availability": "Published",
-      "version": "5.0.0",
+      "version": "5.1.0",
       "use": "use Osysharp.Agents@5;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "5.1.0",
         "5.0.0",
         "4.4.0",
         "4.3.0",
@@ -61,7 +62,7 @@
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.HumanRequests \u2014 an Osy# package. an agent\u0027s proposals and questions as requests in the work queue of the person they are for: the proposal shown as the exact call, why, and what the agent had looked at; approve, reject with a reason, or approve and let it do this alone from now on; the answer carried back to the waiting work; an inbox item handed to an agent and taken back; work an agent gave up on put to its sponsor; and the tree of a piece of agent work on its page \u2014 who is doing what, where each piece stands, whom it waits for and what it cost.",
       "availability": "Published",
-      "version": "5.5.0",
+      "version": "5.6.0",
       "use": "use Osysharp.Agents.HumanRequests@5;",
       "stars": 0,
       "source": "topic",
@@ -71,6 +72,7 @@
         "osy-completes-osysharp-humanrequests"
       ],
       "versions": [
+        "5.6.0",
         "5.5.0",
         "5.4.0",
         "5.3.0",
@@ -82,8 +84,7 @@
         "2.1.0",
         "2.0.0",
         "1.5.0",
-        "1.4.0",
-        "1.3.0"
+        "1.4.0"
       ],
       "minPlatform": "0.29.4"
     },
@@ -92,12 +93,13 @@
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Inspector \u2014 an Osy# package. one page for a piece of an AI agent\u0027s work, for a person who was not there: what was asked, by whom, for whom and as which account; the brief and the result; what the agent may do alone and what it proposes; the instruction set it ran with and what has changed since; every step in order with models, reasons, arguments as a person reads them, answers, proposals and who decided, questions and answers, waits and how long; delegated work as a tree; cost per step and in all against its limit; whether the record\u0027s chain still checks; and what was erased, shown as erased. Read-only, filterable, and each step has a link.",
       "availability": "Published",
-      "version": "5.2.0",
+      "version": "5.3.0",
       "use": "use Osysharp.Agents.Inspector@5;",
       "stars": 0,
       "source": "topic",
       "folder": "inspector",
       "versions": [
+        "5.3.0",
         "5.2.0",
         "5.1.0",
         "5.0.0",
@@ -106,8 +108,7 @@
         "3.0.0",
         "2.1.0",
         "2.0.0",
-        "1.3.0",
-        "1.2.0"
+        "1.3.0"
       ],
       "minPlatform": "0.29.4"
     },
@@ -116,12 +117,13 @@
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Management \u2014 an Osy# package. the screens a person runs an app\u0027s AI agents from: every agent with who answers for it, what it does alone, proposes and never does, its skills, the specialists it hands work to, what it has spent of its limits, how often people corrected it, and Pause and Resume with the reason; all the agents\u0027 work, filtered by agent, state, person, time and what it was charged to, each piece with its tree, what it waits for, its steps and Stop; everybody the agents are waiting on, for how long; every standing rule with who gave it, how often it has been used and Take back; what was spent by agent, skill, person and charge against each limit, and what a limit stopped; and who may do what.",
       "availability": "Published",
-      "version": "4.0.0",
+      "version": "4.1.0",
       "use": "use Osysharp.Agents.Management@4;",
       "stars": 0,
       "source": "topic",
       "folder": "management",
       "versions": [
+        "4.1.0",
         "4.0.0",
         "3.8.0",
         "3.7.0",
@@ -133,8 +135,7 @@
         "3.1.0",
         "3.0.0",
         "2.1.0",
-        "2.0.0",
-        "1.2.0"
+        "2.0.0"
       ],
       "minPlatform": "0.29.4"
     },
@@ -143,7 +144,7 @@
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Processes \u2014 an Osy# package. agents inside business processes: each piece of an agent\u0027s work given in a workflow\u0027s run is told on that run \u2014 given, waiting on a person, finished, failed, called off \u2014 in the state that gave it, and opens in place as the full inspector; the work\u0027s own page says which run of which process it is a step of; a run is listed from its first agent step with nothing written in the workflow; and a table of a run\u0027s agent work with what each cost.",
       "availability": "Published",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "use": "use Osysharp.Agents.Processes@3;",
       "stars": 0,
       "source": "topic",
@@ -153,6 +154,7 @@
         "osy-completes-osysharp-processes"
       ],
       "versions": [
+        "3.5.0",
         "3.4.0",
         "3.3.0",
         "3.2.0",
@@ -161,8 +163,7 @@
         "2.1.0",
         "2.0.0",
         "1.3.0",
-        "1.2.0",
-        "1.1.0"
+        "1.2.0"
       ],
       "minPlatform": "0.29.4"
     },
@@ -171,19 +172,19 @@
       "repository": "osysharp/agents",
       "description": "Osysharp.Agents.Teaching \u2014 an Osy# package. the screens people teach an AI agent on: Correct this on a piece of its work \u2014 the result, a step, a proposal \u2014 with what was wrong, what right looks like and why, and an instruction proposed from it in the same breath; and an agent\u0027s Instructions page: what is waiting to be read, what is active and since when, who decided, what each was drawn from, how much work was sent it and how often it was still corrected, with Activate, Edit, Reject, Retire and Roll back for those the app admits.",
       "availability": "Published",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "use": "use Osysharp.Agents.Teaching@3;",
       "stars": 0,
       "source": "topic",
       "folder": "teaching",
       "versions": [
+        "3.3.0",
         "3.2.0",
         "3.1.0",
         "3.0.0",
         "2.2.0",
         "2.1.0",
-        "2.0.0",
-        "1.2.0"
+        "2.0.0"
       ],
       "minPlatform": "0.29.4"
     },
@@ -234,11 +235,12 @@
       "repository": "osysharp/assignments",
       "description": "Osysharp.Assignments \u2014 an Osy# package. durable assignments: a piece of work somebody asked for, owned until its outcome is reached \u2014 completion by declared criteria (or a written exception), re-openable with its record; agent runs, processes, requests and handoffs attached to it; progress told apart from activity; waiting, blocked, overdue and stalled worked out with their reasons; linked and nested assignments; and what it has cost.",
       "availability": "Published",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "use": "use Osysharp.Assignments@3;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "3.1.0",
         "3.0.0",
         "2.4.0",
         "2.3.0",
@@ -247,7 +249,7 @@
         "2.0.0",
         "1.1.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Assignments.Agents",
@@ -348,11 +350,12 @@
       "repository": "osysharp/automations",
       "description": "Osysharp.Automations \u2014 an Osy# package. rules that do an app\u0027s own work when something happens \u2014 a trigger from any event about the record or the hourly clock, conditions on the record\u0027s own fields as the rule\u0027s author may read them (and how long it has waited), and steps that are the app\u0027s own [Action] functions with the choices they offer; run in order, as the person who saved them under their own security, loop-protected, each fire recorded; the app\u0027s rules declared in code, copied by the team or a person to change them (restorable, lockable).",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.Automations@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.8.0",
@@ -362,7 +365,7 @@
         "0.6.1",
         "0.6.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.BankId",
@@ -500,11 +503,12 @@
       "repository": "osysharp/classbookings",
       "description": "Osysharp.ClassBookings \u2014 an Osy# package. bookable sessions with numbered places that are never overbooked \u2014 a first-come waiting list whose freed places are offered for a limited time (or given at once) on a durable clock, booking windows, late cancellation and no-shows heard as events for the app to charge, check-in, walk-ins and the register closing by itself, weekly series in the app\u0027s time zone with one-off changes, instructors, rooms and equipment that no two sessions hold at once, reminders before a session, app-defined booking rules, booking for the people one acts for \u2014 with a timetable, a my-bookings page and the register.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.ClassBookings@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "0.7.0",
         "0.6.0",
@@ -512,7 +516,7 @@
         "0.4.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0",
+      "minPlatform": "0.29.4",
       "exports": [
         "policy BookableSession.TeachesSession"
       ]
@@ -537,11 +541,12 @@
       "repository": "osysharp/conversations",
       "description": "Osysharp.Conversations \u2014 an Osy# package. one conversation across channels \u2014 a single ordered timeline of messages, notes and events per conversation, visibility per entry enforced by rules (internal never reaches a customer), channels as adapters (email, SMS), a chat widget for a page or as a launcher in its corner with the app\u0027s own help above the first message, unread chat replies mailed (or sent on whichever channel reaches the kind of contact point the app names) with a single-use continue link, parties proven by a mailed code and merged or unmerged, people copied in and taken off by the desk, a message split off into a conversation of its own (it moves, with its files and its mail thread), side conversations started beside one \u2014 mail to somebody outside or a thread inside the team, drawn as a card on its timeline that opens into its own thread, the other side never seeing the conversation it is beside, each customer answered in their own language with every message scrubbed of card numbers at rest, a redacted canonical copy in the shared memory corpus, files on messages \u2014 a pasted screenshot shown in place, a source file previewed with its lines coloured, a ZIP listed, every file a download readable exactly where its message is \u2014 and an erasure run that reaches every copy, recorded and run only as a privacy request\u0027s plan or a conversation\u0027s period says (Osysharp.Privacy.Conversations).",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Conversations@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.29.0",
         "0.28.0",
@@ -552,7 +557,7 @@
         "0.25.0",
         "0.24.1"
       ],
-      "minPlatform": "0.29.2",
+      "minPlatform": "0.29.4",
       "exports": [
         "policy ConversationAccess.IsCustomer",
         "policy ConversationAccess.IsCustomerIn",
@@ -591,7 +596,7 @@
       "repository": "osysharp/conversations",
       "description": "Osysharp.Conversations.Mail \u2014 an Osy# package. email as a channel for Osysharp.Conversations \u2014 replies through Osysharp.Mail\u0027s outbox, from the address the customer wrote to and threaded; a mail received continues its conversation; out-of-office replies and bounces recognised.",
       "availability": "Published",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "use": "use Osysharp.Conversations.Mail@1;",
       "stars": 0,
       "source": "topic",
@@ -601,6 +606,7 @@
         "osy-completes-osysharp-mail-receiving"
       ],
       "versions": [
+        "1.5.0",
         "1.4.0",
         "1.3.0",
         "1.2.0",
@@ -611,14 +617,14 @@
         "0.4.1",
         "0.4.0"
       ],
-      "minPlatform": "0.29.2"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Conversations.Sms",
       "repository": "osysharp/conversations",
       "description": "Osysharp.Conversations.Sms \u2014 an Osy# package. text messages as a channel for Osysharp.Conversations \u2014 replies through Osysharp.Sms\u0027s outbox from the app\u0027s own number, a text received continues that number\u0027s latest conversation within a window, carrier delivery reports, and a refusal of an alphanumeric sender that could never be answered.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Conversations.Sms@1;",
       "stars": 0,
       "source": "topic",
@@ -628,6 +634,7 @@
         "osy-completes-osysharp-sms"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0",
@@ -637,7 +644,7 @@
         "0.1.1",
         "0.1.0"
       ],
-      "minPlatform": "0.29.2"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Csv",
@@ -787,11 +794,12 @@
       "repository": "osysharp/guardianship",
       "description": "Osysharp.Guardianship \u2014 an Osy# package. who acts for whom: a child added by their guardian as an account they cannot sign in to yet, a second guardian invited by address, standings (acts for them, kept informed, ended) that change by themselves when the child comes of age, consents the guardian gives on the child\u0027s behalf against versioned wording, emergency contacts and the people who may collect them, care notes for staff on site \u2014 and one policy, Guardianship.ActsForDependant, for an app\u0027s own rules.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.Guardianship@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.4.0",
@@ -799,7 +807,7 @@
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.1",
+      "minPlatform": "0.29.4",
       "exports": [
         "policy Guardianship.ActsForDependant",
         "policy Guardianship.ActsForSomeone",
@@ -812,11 +820,12 @@
       "repository": "osysharp/humanrequests",
       "description": "Osysharp.HumanRequests \u2014 an Osy# package. requests put to people \u2014 a question with typed options, an approval bound to the exact version approved, a request for information or a document \u2014 from a person, a process or an agent, with a deadline in business hours, reminders and escalation; answered in the app\u0027s work queue or, with no account, through a link that opens that one request; the answer comes back typed to whatever waits for it, however long that takes.",
       "availability": "Published",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "use": "use Osysharp.HumanRequests@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.2.0",
         "2.1.0",
         "2.0.0",
         "1.8.0",
@@ -825,7 +834,7 @@
         "1.5.0",
         "1.4.0"
       ],
-      "minPlatform": "0.29.3",
+      "minPlatform": "0.29.4",
       "exports": [
         "policy HumanRequest.AnswersRequests",
         "policy HumanRequest.HandlesRequests"
@@ -863,11 +872,12 @@
       "repository": "osysharp/identity",
       "description": "Osysharp.Identity \u2014 an Osy# package. who signs in, and which of the app\u0027s roles each person holds \u2014 the base every people-aware kit builds on.",
       "availability": "Published",
-      "version": "0.12.0",
-      "use": "use Osysharp.Identity@0;",
+      "version": "1.0.0",
+      "use": "use Osysharp.Identity@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.0.0",
         "0.12.0",
         "0.11.0",
         "0.10.0",
@@ -877,18 +887,9 @@
         "0.8.0",
         "0.7.0"
       ],
-      "minPlatform": "0.27.0",
+      "minPlatform": "0.29.4",
       "exports": [
-        "CurrentPrincipal",
-        "HeldThere",
-        "IsOfferedRole",
-        "IsUnreachableAddress",
-        "LooksLikeEmail",
-        "NormalisedEmail",
-        "OfferedRoles",
-        "PersonName",
-        "RoleLabel",
-        "policy IsAuthenticator"
+        "policy RoleGrant.IsAuthenticator"
       ]
     },
     {
@@ -896,23 +897,24 @@
       "repository": "osysharp/incidentreports",
       "description": "Osysharp.IncidentReports \u2014 an Osy# package. confidential incident reports \u2014 injuries, near misses, damage, concerns \u2014 in categories and severities the app defines, with the people involved and witnesses (accounts or just names), their statements, injuries and treatment, photos and files, a review that classifies the report, records the cause and sets corrective actions with owners and due dates, a close that waits for those actions, notices to the people who must be told (a child\u0027s guardians) with their acknowledgement, a deadline for reporting to an authority watched on a durable clock, a register with a CSV export \u2014 and a reporter\u0027s page, a review desk, the register and a setup page.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.IncidentReports@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.IncidentReports.Guardianship",
       "repository": "osysharp/incidentreports",
       "description": "Osysharp.IncidentReports.Guardianship \u2014 an Osy# package. the guardians Osysharp.Guardianship links are who Osysharp.IncidentReports tells when somebody they look after is named in an incident \u2014 offered on the review desk, told in one call, and their acknowledgement kept.",
       "availability": "Published",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "use": "use Osysharp.IncidentReports.Guardianship@0;",
       "stars": 0,
       "source": "topic",
@@ -922,23 +924,25 @@
         "osy-completes-osysharp-guardianship"
       ],
       "versions": [
+        "0.5.0",
         "0.4.0",
         "0.3.0",
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Invitations",
       "repository": "osysharp/invitations",
       "description": "Osysharp.Invitations \u2014 an Osy# package. invite a person by address with their role (and organisation) fixed when it is sent \u2014 mailed, reminded, expiring, revocable and resendable as a durable run; answered only by the invited address: a newcomer through a single-use mailed link, an existing account only once fully signed in (its second step included) and with that address proven.",
       "availability": "Published",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "use": "use Osysharp.Invitations@3;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "3.1.0",
         "3.0.0",
         "2.9.0",
         "2.8.0",
@@ -965,11 +969,12 @@
       "repository": "osysharp/knowledgebase",
       "description": "Osysharp.KnowledgeBase \u2014 an Osy# package. a knowledge base and its public help centre \u2014 markdown articles in categories and sections, drafts, numbered versions, review before publishing (nobody publishes their own words while review is on), a version per language with the original as fallback, team-only articles that never reach a customer or a search, search and suggestions as a person types \u2014 in each version\u0027s own language, so an inflected word finds its other forms, and by meaning once the app has an embedder \u2014 structured data and a sitemap for search engines, and the desk to write, review and arrange it all.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.KnowledgeBase@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.4.0",
         "1.3.0",
@@ -978,7 +983,7 @@
         "1.0.0",
         "0.9.1"
       ],
-      "minPlatform": "0.29.1",
+      "minPlatform": "0.29.4",
       "exports": [
         "KnowledgeSitemap"
       ]
@@ -1299,11 +1304,12 @@
       "repository": "osysharp/mail",
       "description": "Osysharp.Mail \u2014 an Osy# package. mail an app sends \u2014 one message shape, a pluggable sender, an outbox that delivers after the commit and holds mail when there is no sender; connected mailboxes it sends from (and, with Osysharp.Mail.Receiving, reads); MIME parsing and reply extraction.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.Mail@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.16.0",
@@ -1317,7 +1323,7 @@
         "0.10.0",
         "0.9.0"
       ],
-      "minPlatform": "0.29.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Mail.Gmail",
@@ -1384,12 +1390,13 @@
       "repository": "osysharp/mail",
       "description": "Osysharp.Mail.Receiving \u2014 an Osy# package. watched mailboxes \u2014 new mail pushed (Gmail via Pub/Sub, Microsoft 365 via Graph) with a half-hourly safety net, or polled; each message kept once with its original, handed to the app\u0027s receiver after the commit, retried, failed with its reason, erasable by sender; and the settings page for whoever manages them.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.Mail.Receiving@1;",
       "stars": 0,
       "source": "topic",
       "folder": "receiving",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.7.0",
@@ -1399,7 +1406,7 @@
         "0.5.0",
         "0.4.1"
       ],
-      "minPlatform": "0.28.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Mail.Resend",
@@ -1468,16 +1475,17 @@
       "repository": "osysharp/memberships",
       "description": "Osysharp.Memberships \u2014 an Osy# package. memberships and passes \u2014 day tickets, monthly and yearly memberships, cards of N visits (a pack of Osysharp.PrepaidCredits), starting on a date or on the first visit; admission that uses a visit, never goes below zero and says plainly why somebody may not enter; pauses that move the end date, extension, renewal (by hand or by the app\u0027s payment) and the notice before it ends, transfer, family members on one membership, and its unused value in money \u2014 every change and every attempt to enter recorded with who and why \u2014 with a my-memberships page, a desk page and a plans page.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Memberships@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0",
+      "minPlatform": "0.29.4",
       "exports": [
         "policy Membership.SharesMembership"
       ]
@@ -1608,11 +1616,12 @@
       "repository": "osysharp/notifications",
       "description": "Osysharp.Notifications \u2014 an Osy# package. telling a person something needs them \u2014 a bell with a live count and a list (read and unread, mark all read), a push to their phone or browser at once (Web Push, VAPID) and a daily mail digest of what they have not seen or a mention mailed at once (their own choices, in their own language), delivered durably after the commit, deduplicated while unread, and never about a record the recipient may not read under their own security.",
       "availability": "Published",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "use": "use Osysharp.Notifications@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.2.0",
         "2.1.0",
         "2.0.0",
         "1.5.0",
@@ -1625,32 +1634,33 @@
         "1.1.0",
         "1.0.0"
       ],
-      "minPlatform": "0.28.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.OfferSales",
       "repository": "osysharp/offersales",
       "description": "Osysharp.OfferSales \u2014 an Osy# package. sell a few simple offers \u2014 a ticket, a pass, a pack, a membership \u2014 online through any payment provider, by transfer or pay-at-the-desk marked received, or across a counter (cash, a card terminal, a reader or a QR code), for the buyer or somebody they buy for; prices, sale windows, limited places and a per-person limit; each purchase recorded with a receipt number, held while it is paid and lapsing when it is not; paid announced exactly once, refunds whole or in part announced once each; the day\u0027s takings by channel and method and a CSV \u2014 with an offers page, a buyer\u0027s purchases, a counter and an offers desk.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.OfferSales@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.1.0"
       ],
-      "minPlatform": "0.29.2"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.OfferSales.Memberships",
       "repository": "osysharp/offersales",
       "description": "Osysharp.OfferSales.Memberships \u2014 an Osy# package. an Osysharp.Memberships plan as an Osysharp.OfferSales offer \u2014 sold to whoever it was bought for once it is paid, at what was paid, and ended when it is refunded in full.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.OfferSales.Memberships@1;",
       "stars": 0,
       "source": "topic",
@@ -1660,20 +1670,21 @@
         "osy-completes-osysharp-memberships"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.29.2"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.OfferSales.PrepaidCredits",
       "repository": "osysharp/offersales",
       "description": "Osysharp.OfferSales.PrepaidCredits \u2014 an Osy# package. a pack of Osysharp.PrepaidCredits as an Osysharp.OfferSales offer \u2014 credits, a scope and a validity \u2014 granted to whoever it was bought for once it is paid, and voided when it is refunded in full.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.OfferSales.PrepaidCredits@1;",
       "stars": 0,
       "source": "topic",
@@ -1683,24 +1694,26 @@
         "osy-completes-osysharp-prepaidcredits"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.29.2"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Organizations",
       "repository": "osysharp/organizations",
       "description": "Osysharp.Organizations \u2014 an Osy# package. customer companies and internal teams: who belongs to which, roles held within one organisation (the app\u0027s own roles, scoped), mail domains that put a newcomer with a PROVEN address in the right company, taking a person out (or leaving) \u2014 recorded, mailed, the last owner kept \u2014 and membership rows that remember their source and external id so single sign-on and SCIM can keep them in step.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Organizations@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.12.0",
         "0.11.0",
@@ -1713,7 +1726,7 @@
         "0.4.1",
         "0.4.0"
       ],
-      "minPlatform": "0.29.3",
+      "minPlatform": "0.29.4",
       "exports": [
         "policy HoldsRoleIn",
         "policy IsMemberOf",
@@ -1725,18 +1738,19 @@
       "repository": "osysharp/organizations",
       "description": "Osysharp.Organizations.ServicePlans \u2014 an Osy# package. the service each customer organisation gets \u2014 its tier, its entitlements (by tier or its own contract, for a period), its account team (owner, pod, backup) and its VIP people \u2014 set by the app\u0027s organisation managers alone, and carried for support and sales kits to route and promise by; with a settings page for the tiers.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.Organizations.ServicePlans@1;",
       "stars": 0,
       "source": "topic",
       "folder": "serviceplans",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.3.0",
         "0.2.2"
       ],
-      "minPlatform": "0.29.3"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.PageBuilder",
@@ -1868,54 +1882,52 @@
       "repository": "osysharp/prepaidcredits",
       "description": "Osysharp.PrepaidCredits \u2014 an Osy# package. prepaid uses: packs of credits granted to a person (a class pack, a ten-visit card, desk-hours), optionally expiring and scoped, spent several at a time from the pack that expires first, never below zero, idempotent per reference, refundable, for the holder or somebody they pay for; staff adjust, extend, void and move credits with a reason; expiry and low-balance notices; a statement the holder reads; and the value still owed \u2014 with a my-credits page and a desk page.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.PrepaidCredits@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Presence",
       "repository": "osysharp/presence",
       "description": "Osysharp.Presence \u2014 an Osy# package. who else is on a record, live \u2014 a presence topic addressed by any record\u0027s id, staff-only by the app\u0027s own rule, each seat stamped with who by the platform and carrying an activity (viewing, replying, assigning) but never content; a seats strip for the record\u0027s header; and the \u0027moved first\u0027 sentence that turns a concurrency refusal into who changed which fields and when.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.Presence@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.2.0",
         "0.1.2"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy \u2014 an Osy# package. what the app holds about a person and why it may keep it \u2014 a versioned holder contract every kit implements, categories with a retention basis and a period the tenant sets within declared limits (with jurisdiction presets and a fiscal-year-aware end date), requests that plan erase / keep restricted until a date / blocked per category and run as a workflow, a response that says what was erased and what was kept and why, an access and portability export, and a daily purge.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.Privacy@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
-        "0.18.0",
-        "0.17.0",
-        "0.16.0",
-        "0.15.0",
-        "0.14.0",
-        "0.13.0"
+        "0.18.0"
       ],
-      "minPlatform": "0.29.3"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Agents",
@@ -1936,8 +1948,7 @@
         "3.3.0",
         "3.2.0",
         "3.1.0",
-        "3.0.0",
-        "2.1.0"
+        "3.0.0"
       ],
       "minPlatform": "0.29.4"
     },
@@ -1946,7 +1957,7 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Agents.HumanRequests \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Agents.HumanRequests \u2014 the inbox items a person handed to an AI agent: in their copy of their data, and taken off them when they ask to be erased, once every item has come back; that it was handed over, to which agent and how it came back stay",
       "availability": "Published",
-      "version": "3.5.0",
+      "version": "3.6.0",
       "use": "use Osysharp.Privacy.Agents.HumanRequests@3;",
       "stars": 0,
       "source": "topic",
@@ -1956,12 +1967,12 @@
         "osy-completes-osysharp-agents-humanrequests"
       ],
       "versions": [
+        "3.6.0",
         "3.5.0",
         "3.4.0",
         "3.3.0",
         "3.2.0",
-        "3.1.0",
-        "3.0.0"
+        "3.1.0"
       ],
       "minPlatform": "0.29.4"
     },
@@ -1970,7 +1981,7 @@
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Assignments \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Assignments \u2014 the people on an assignment (found by account) and the person an assignment is about (found by what the app marked): in their copy of their data, kept out of use on request, and erased on request while the assignment, its criteria and how it ended stay \u2014 a colleague reads as somebody no longer here, the person it was about as a former customer; an assignment about somebody loses its words two years after it closed, with legal holds honoured.",
       "availability": "Published",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "use": "use Osysharp.Privacy.Assignments@2;",
       "stars": 0,
       "source": "topic",
@@ -1980,20 +1991,20 @@
         "osy-completes-osysharp-assignments"
       ],
       "versions": [
+        "2.5.0",
         "2.4.0",
         "2.3.0",
         "2.2.0",
-        "2.1.0",
-        "2.0.0"
+        "2.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.ClassBookings",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.ClassBookings \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.ClassBookings \u2014 the places a person booked or waited for, their attendance, late cancellations and no-shows: counted, in their copy of their data, and erased when they ask, a place they still held passing to the next person waiting.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.ClassBookings@1;",
       "stars": 0,
       "source": "topic",
@@ -2003,19 +2014,19 @@
         "osy-completes-osysharp-classbookings"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Conversations",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Conversations \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Conversations \u2014 complaints kept RESTRICTED for legal claims \u2014 read only for a claim, every read logged \u2014 while the rest of a person\u0027s conversations, their contact points and the redacted copies are erased on request, a daily purge that ends every conversation\u0027s period, the app\u0027s own say on which conversations concern a claim, and a person with no account proving their address to ask for themselves.",
       "availability": "Published",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "use": "use Osysharp.Privacy.Conversations@1;",
       "stars": 0,
       "source": "topic",
@@ -2025,20 +2036,21 @@
         "osy-completes-osysharp-conversations"
       ],
       "versions": [
+        "1.5.0",
         "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0"
       ],
-      "minPlatform": "0.29.2"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Guardianship",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Guardianship \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Guardianship \u2014 who looks after a person and whom they look after, their date of birth and care notes (special-category data), the consents answered for them, their emergency contacts and the invitations to their address: counted, in their copy of their data, and erased when they ask.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.Guardianship@1;",
       "stars": 0,
       "source": "topic",
@@ -2048,19 +2060,19 @@
         "osy-completes-osysharp-guardianship"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.HumanRequests",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.HumanRequests \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.HumanRequests \u2014 the requests put to a person (by account, or by the address a link was sent to) and the requests marked as about them: in their copy of their data with what they were asked and answered, kept out of use, and erased when they ask \u2014 the request left standing with how it ended, and a process run that told it told again without them",
       "availability": "Published",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "use": "use Osysharp.Privacy.HumanRequests@2;",
       "stars": 0,
       "source": "topic",
@@ -2070,21 +2082,21 @@
         "osy-completes-osysharp-humanrequests"
       ],
       "versions": [
+        "2.6.0",
         "2.5.0",
         "2.4.0",
         "2.3.0",
         "2.2.0",
-        "2.1.0",
-        "2.0.0"
+        "2.1.0"
       ],
-      "minPlatform": "0.29.3"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.IncidentReports",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.IncidentReports \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.IncidentReports \u2014 the reports a person filed, the reports naming them with their injury, care and statement, and what they were told about an incident: special-category data kept on a legal obligation, counted, in their copy of their data, and erased from the record once its period ends.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.IncidentReports@1;",
       "stars": 0,
       "source": "topic",
@@ -2094,19 +2106,19 @@
         "osy-completes-osysharp-incidentreports"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.KnowledgeBase",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.KnowledgeBase \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.KnowledgeBase \u2014 the articles and versions a person wrote or published and the review steps they took, found by their account, in their copy of their data, their review notes kept restricted on request, and their name taken off everything when they ask to be erased while the articles stay.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.KnowledgeBase@1;",
       "stars": 0,
       "source": "topic",
@@ -2116,18 +2128,19 @@
         "osy-completes-osysharp-knowledgebase"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Llm",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Llm \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Llm\u0027s meter \u2014 the AI model calls made for a person: found by their account, in their copy of their data, kept out of use on request, taken off the meter when they ask to be erased or after thirteen months while what the calls cost stays counted, with legal holds honoured.",
       "availability": "Published",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "use": "use Osysharp.Privacy.Llm@2;",
       "stars": 0,
       "source": "topic",
@@ -2137,17 +2150,18 @@
         "osy-completes-osysharp-llm"
       ],
       "versions": [
+        "2.2.0",
         "2.1.0",
         "2.0.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.MailReceiving",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.MailReceiving \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Mail.Receiving \u2014 the mail a person sent to the app\u0027s watched mailboxes, as it arrived, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "use": "use Osysharp.Privacy.MailReceiving@1;",
       "stars": 0,
       "source": "topic",
@@ -2157,20 +2171,20 @@
         "osy-completes-osysharp-mail-receiving"
       ],
       "versions": [
+        "1.5.0",
         "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Memberships",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Memberships \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Memberships \u2014 a person\u0027s memberships, who else they let in, every change and every visit, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.Memberships@1;",
       "stars": 0,
       "source": "topic",
@@ -2180,19 +2194,19 @@
         "osy-completes-osysharp-memberships"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Notifications",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Notifications \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Notifications \u2014 a person\u0027s notifications, their preferences and the browsers they allowed to notify them, found by their account, in their copy of their data, kept restricted on request and erased when they ask.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.Notifications@1;",
       "stars": 0,
       "source": "topic",
@@ -2202,19 +2216,20 @@
         "osy-completes-osysharp-notifications"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.OfferSales",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.OfferSales \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.OfferSales \u2014 the purchases a person made or had made for them, how they were paid and what was refunded: kept on the books\u0027 legal obligation, counted, in their copy of their data, and erased when that ends.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.OfferSales@1;",
       "stars": 0,
       "source": "topic",
@@ -2224,18 +2239,18 @@
         "osy-completes-osysharp-offersales"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.2"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.PrepaidCredits",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.PrepaidCredits \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.PrepaidCredits \u2014 a person\u0027s packs, what they used them for and every change to them, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.PrepaidCredits@1;",
       "stars": 0,
       "source": "topic",
@@ -2245,19 +2260,19 @@
         "osy-completes-osysharp-prepaidcredits"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Qualifications",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Qualifications \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Qualifications \u2014 the qualifications a person holds, what they signed and on which text, and the evidence files, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.Qualifications@1;",
       "stars": 0,
       "source": "topic",
@@ -2267,19 +2282,19 @@
         "osy-completes-osysharp-qualifications"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.SatisfactionSurveys",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.SatisfactionSurveys \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.SatisfactionSurveys \u2014 a person\u0027s questions and answers about how it went, found by their account or a proven address, in their copy of their data, kept restricted on request and erased when they ask.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.SatisfactionSurveys@1;",
       "stars": 0,
       "source": "topic",
@@ -2289,19 +2304,20 @@
         "osy-completes-osysharp-satisfactionsurveys"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.ShiftScheduling",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.ShiftScheduling \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.ShiftScheduling \u2014 a person\u0027s shifts, time off, the hours they are not free and their cover requests, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "use": "use Osysharp.Privacy.ShiftScheduling@1;",
       "stars": 0,
       "source": "topic",
@@ -2311,18 +2327,18 @@
         "osy-completes-osysharp-shiftscheduling"
       ],
       "versions": [
+        "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.Sms",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.Sms \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.Sms \u2014 the texts the app sent a person, found by their number, in their copy of their data and erased when they ask.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.Sms@1;",
       "stars": 0,
       "source": "topic",
@@ -2332,19 +2348,19 @@
         "osy-completes-osysharp-sms"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.UserAccounts",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.UserAccounts \u2014 an Osy# package. Osysharp.Privacy\u0027s part for Osysharp.UserAccounts \u2014 the step-up for self-service requests (a code to the account\u0027s own address, typed back, spent once by the request\u0027s run), and accounts made for somebody who never signs in: in their guardian\u0027s copy of their data, and erased with the person they were made for.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.Privacy.UserAccounts@1;",
       "stars": 0,
       "source": "topic",
@@ -2354,21 +2370,20 @@
         "osy-completes-osysharp-useraccounts"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0",
-        "1.0.0",
-        "0.7.0",
-        "0.6.0"
+        "1.0.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Privacy.WorkRepositories",
       "repository": "osysharp/privacy",
       "description": "Osysharp.Privacy.WorkRepositories \u2014 an Osy# package. Osysharp.Privacy\u0027s holder for Osysharp.WorkRepositories \u2014 the items of an assignment\u0027s repository that are about a person (found by what the app marked, or by the assignment they belong to) and what a person contributed (found by account): in their copy of their data, kept out of use on request, erased on request while each item keeps its place in the record, and each kind erased for everybody when its own period ends \u2014 the app\u0027s rule per kind as a category the tenant can change, with legal holds honoured.",
       "availability": "Published",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "use": "use Osysharp.Privacy.WorkRepositories@2;",
       "stars": 0,
       "source": "topic",
@@ -2378,6 +2393,7 @@
         "osy-completes-osysharp-workrepositories"
       ],
       "versions": [
+        "2.6.0",
         "2.5.0",
         "2.4.0",
         "2.3.0",
@@ -2385,50 +2401,53 @@
         "2.1.0",
         "2.0.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.ProblemReports",
       "repository": "osysharp/problemreports",
       "description": "Osysharp.ProblemReports \u2014 an Osy# package. problem reports between apps \u2014 the wire and the receiving side: a reporter sends each problem it sees, by its own key, as it now is (evidence, occurrences, its steps from triaged to verified gone), in one PUT with an API key, and the receiver keeps one record per key; the receiver decides who may report and what a report becomes. The reporting side is Osysharp.ProblemReports.Sending.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.ProblemReports@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.ProblemReports.Sending",
       "repository": "osysharp/problemreports",
       "description": "Osysharp.ProblemReports.Sending \u2014 an Osy# package. the reporting side of Osysharp.ProblemReports \u2014 mark a problem owed inside the work that moved it, and send what is owed from your own schedule, each report as the problem now is; widening retries that never give up and never slow the reporter, a receiver that is down costing one call per wait, off until the receiver\u0027s address and key are set, and a line per problem for your own page.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.ProblemReports.Sending@1 { secret \u0022ProblemReceiverKey\u0022; }",
       "stars": 0,
       "source": "topic",
       "folder": "sending",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Processes",
       "repository": "osysharp/processes",
       "description": "Osysharp.Processes \u2014 an Osy# package. business processes as workflows the app names: every run listed and searched by process, state, age and what is stuck; one run drawn on a canvas with where it is and the path it took; each state it was in and for how long, what happened there in order \u2014 moves, claims, reminders, deadlines, the process\u0027s own notes and the steps other kits record; what the run has spent on models against the limit set for each run; and the runs it started.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.Processes@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.10.0",
         "1.9.0",
@@ -2439,50 +2458,53 @@
         "1.4.0",
         "1.3.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Qualifications",
       "repository": "osysharp/qualifications",
       "description": "Osysharp.Qualifications \u2014 an Osy# package. qualifications a person holds \u2014 licences, certificates, inductions, checks and signed waivers \u2014 of kinds with a validity in months (or none), recorded by staff or submitted with evidence for verification, a waiver signed on the exact text version the person was shown (by them, or by whoever acts for them), revocation and rejection with the reason, a renewal notice before each lapses and word when it does, and one call answering whether somebody holds what is needed now and why not \u2014 with a person\u0027s own page, a staff page of what lapses soon and what waits for verification, and a kinds page with the waiver texts.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Qualifications@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.RecordTimeline",
       "repository": "osysharp/recordtimeline",
       "description": "Osysharp.RecordTimeline \u2014 an Osy# package. a record\u0027s timeline, from the events the app and its kits raise \u2014 one line per event on the record it is about and on each record it rolls up to, said in the reader\u0027s words from the event\u0027s own sentence, shown only to somebody who may read the record, kept for a declared time; one component to place it on a record\u0027s page.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.RecordTimeline@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.2.0",
         "0.1.3"
       ],
-      "minPlatform": "0.27.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.ReplyComposer",
       "repository": "osysharp/replycomposer",
       "description": "Osysharp.ReplyComposer \u2014 an Osy# package. where a person writes a reply to any record \u2014 saved replies with typed placeholders filled from the record (an unknown key refused when saved, an unfillable one refused at send), macros that stage the app\u0027s own verbs and run them with the send, markdown formatting with a bar and keys that act on the selection, drafts saved per record and per author that survive a reload (and a seam for a draft prepared by someone else), the writer\u0027s signature, files pasted, dropped or picked, and \u0027send and set\u2026\u0027 as the app\u0027s choice.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.ReplyComposer@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.9.0",
@@ -2490,18 +2512,19 @@
         "0.7.0",
         "0.6.3"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Reports",
       "repository": "osysharp/reports",
       "description": "Osysharp.Reports \u2014 an Osy# package. reports a team builds for itself \u2014 start from one thing the app keeps, pick fields by following its relations, group, measure (counts, totals, averages, medians and percentiles) and filter, all computed in the database as the reader may read it \u2014 read as figures, a table and a chart, exported as CSV, saved and shared by name.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.Reports@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.5.0",
         "1.4.0",
@@ -2514,7 +2537,7 @@
         "0.4.1",
         "0.4.0"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Resend",
@@ -2557,18 +2580,19 @@
       "repository": "osysharp/satisfactionsurveys",
       "description": "Osysharp.SatisfactionSurveys \u2014 an Osy# package. asking the person a piece of work served how it went \u2014 one good-or-bad answer and an optional comment per subject and person (held by the database), answered from a mail link with no account or signed in on the app\u0027s page, changeable for a while, applied durably after the commit, and read back as a summary: answered, good, week by week, recent comments.",
       "availability": "Published",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "use": "use Osysharp.SatisfactionSurveys@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.2.0",
         "1.1.0",
         "1.0.0",
         "0.7.0",
         "0.6.0",
         "0.5.2"
       ],
-      "minPlatform": "0.28.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Seo",
@@ -2592,11 +2616,12 @@
       "repository": "osysharp/shiftscheduling",
       "description": "Osysharp.ShiftScheduling \u2014 an Osy# package. a staff rota \u2014 shifts with a number of places, positions and what working one requires (answered by the app, or a qualifications kit), drafts published in one go, places a manager assigns or a worker claims (never over-filled, one place a shift, no overlaps, approved time off, weekly unavailability and an hours cap respected, the app\u0027s own rules asked), cover requests and swaps with approval, copying a week, hours per person and period, and a durable reminder before every shift \u2014 with a worker\u0027s my-shifts page, a manager\u0027s week and a requests page.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.ShiftScheduling@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.6.0",
         "0.5.0",
@@ -2605,14 +2630,14 @@
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.ShiftScheduling.Qualifications",
       "repository": "osysharp/shiftscheduling",
       "description": "Osysharp.ShiftScheduling.Qualifications \u2014 an Osy# package. a rota position\u0027s requirements answered by Osysharp.Qualifications \u2014 nobody is put on a shift needing a qualification they do not hold in force that day, and the refusal says why in the qualifications kit\u0027s words.",
       "availability": "Published",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "use": "use Osysharp.ShiftScheduling.Qualifications@0;",
       "stars": 0,
       "source": "topic",
@@ -2622,13 +2647,14 @@
         "osy-completes-osysharp-qualifications"
       ],
       "versions": [
+        "0.6.0",
         "0.5.0",
         "0.4.0",
         "0.3.0",
         "0.2.0",
         "0.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Shipping",
@@ -2651,11 +2677,12 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop \u2014 an Osy# package. an online shop\u0027s backend \u2014 catalogue, bag, orders, pluggable payment and delivery providers, returns, mail and the staff desk \u2014 with its customers and staff signing in through Osysharp.UserAccounts.",
       "availability": "Published",
-      "version": "4.0.0",
+      "version": "4.1.0",
       "use": "use Osysharp.Shop@4 { egress \u0022api.resend.com\u0022; secret \u0022ResendApiKey\u0022; }",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "4.1.0",
         "4.0.0",
         "3.1.0",
         "3.0.0",
@@ -2663,7 +2690,7 @@
         "1.17.0",
         "1.16.0"
       ],
-      "minPlatform": "0.29.1",
+      "minPlatform": "0.29.4",
       "exports": [
         "GoogleProductFeed",
         "MetaProductFeed",
@@ -2682,7 +2709,7 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Agents \u2014 an Osy# package. the shop\u0027s agents: a description writer that drafts a product\u0027s description from its details when staff ask, offered in the product editor to change and save \u2014 never used by itself; it holds no tools, reads only what the asking staff member reads, is off until staff switch it on, and may spend 5 cents a draft.",
       "availability": "Published",
-      "version": "3.6.0",
+      "version": "3.7.0",
       "use": "use Osysharp.Shop.Agents@3;",
       "stars": 0,
       "source": "topic",
@@ -2692,6 +2719,7 @@
         "osy-completes-osysharp-agents"
       ],
       "versions": [
+        "3.7.0",
         "3.6.0",
         "3.5.0",
         "3.4.0",
@@ -2718,8 +2746,7 @@
       "versions": [
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
       "minPlatform": "0.29.1"
     },
@@ -2755,8 +2782,7 @@
         "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
       "minPlatform": "0.29.1"
     },
@@ -2792,8 +2818,7 @@
         "1.4.0",
         "1.3.0",
         "1.2.0",
-        "1.1.0",
-        "1.0.0"
+        "1.1.0"
       ],
       "minPlatform": "0.29.1"
     },
@@ -2982,19 +3007,20 @@
       "repository": "osysharp/shop",
       "description": "Osysharp.Shop.Reviews \u2014 an Osy# package. product reviews for the shop \u2014 verified buyers only, moderated by staff, averaged for search engines.",
       "availability": "Published",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "use": "use Osysharp.Shop.Reviews@1;",
       "stars": 0,
       "source": "topic",
       "folder": "reviews",
       "versions": [
+        "1.5.0",
         "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0",
         "1.0.0"
       ],
-      "minPlatform": "0.29.1",
+      "minPlatform": "0.29.4",
       "exports": [
         "policy ProductReview.HasBought"
       ]
@@ -3059,11 +3085,12 @@
       "repository": "osysharp/sms",
       "description": "Osysharp.Sms \u2014 an Osy# package. text messages an app sends \u2014 one message shape, a pluggable sender, an outbox that delivers after the commit and holds messages when there is no sender.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Sms@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.6.0",
         "0.5.0",
@@ -3071,7 +3098,7 @@
         "0.4.0",
         "0.3.1"
       ],
-      "minPlatform": "0.28.0"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.Sms.FortySixElks",
@@ -3209,11 +3236,12 @@
       "repository": "osysharp/useraccounts",
       "description": "Osysharp.UserAccounts \u2014 an Osy# package. sign-in (password, or a provider such as Google or GitHub, linked from the account page), sign-up, password reset and change, verified address change (one the desk can start, confirmed from the new address) and verification, an address proven by a mailed link or code, two-step sign-in with an authenticator app and recovery codes, passkeys (several per account, to sign in with no password and no code, and to turn password sign-in off), a phone number for calls (any number, never texted) or for texts (proven by a texted code \u2014 to sign in with, or as an optional second step), and accounts made for somebody who never signs in (a child, a walk-in) by whoever the app names, given an address later \u2014 with pages \u2014 on Osysharp.Identity. Staff are given their roles with Osysharp.UserManagement.",
       "availability": "Published",
-      "version": "3.1.0",
+      "version": "3.2.0",
       "use": "use Osysharp.UserAccounts@3;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "3.2.0",
         "3.1.0",
         "3.0.0",
         "2.5.0",
@@ -3238,7 +3266,7 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.28.1",
+      "minPlatform": "0.29.4",
       "exports": [
         "AddPasskey",
         "AddressMailProblems",
@@ -3275,11 +3303,12 @@
       "repository": "osysharp/usermanagement",
       "description": "Osysharp.UserManagement \u2014 an Osy# package. the user manager: a searchable people list (roles, two-step sign-in, last sign-in, sessions), and audited access changes \u2014 grant and revoke the app\u0027s roles, deactivate and reactivate, reset a lost second factor, sign out everywhere, and the same within an organisation; API keys issued once and revoked at once, and integrations \u2014 programs that work under their own name with keys and a role and can never sign in \u2014 each one a record of who changed whose access, when and why, made only by the app\u0027s people managers.",
       "availability": "Published",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "use": "use Osysharp.UserManagement@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.5.0",
         "1.4.0",
         "1.3.0",
         "1.2.0",
@@ -3364,11 +3393,12 @@
       "repository": "osysharp/webhooks",
       "description": "Osysharp.Webhooks \u2014 an Osy# package. outbound webhooks \u2014 an administrator subscribes an endpoint to any of the events the app and its kits raise about a record; each one is sent as a JSON document signed the Standard Webhooks way under a secret shown once and kept sealed, delivered durably after the commit with doubling retries, given up on in the end and the subscription paused when it keeps failing, every attempt in a delivery log whose documents are removed after a short declared retention; only what the subscription\u0027s maker may read is ever sent; a settings page to add, test, pause, roll the secret of and remove subscriptions and to send a failed delivery again.",
       "availability": "Published",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "use": "use Osysharp.Webhooks@1;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "1.1.0",
         "1.0.0",
         "0.6.0",
         "0.5.0",
@@ -3376,18 +3406,19 @@
         "0.4.1",
         "0.4.0"
       ],
-      "minPlatform": "0.27.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.WorkQueues",
       "repository": "osysharp/workqueues",
       "description": "Osysharp.WorkQueues \u2014 an Osy# package. work queues, who holds what, and the service levels promised on it, over any item an app derives from WorkItem \u2014 and typed links between items, of kinds the app declares \u2014 with the screens a team works it from.",
       "availability": "Published",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "use": "use Osysharp.WorkQueues@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.2.0",
         "2.1.0",
         "2.0.0",
         "1.9.0",
@@ -3414,7 +3445,7 @@
       "repository": "osysharp/workqueues",
       "description": "Osysharp.WorkQueues.Notifications \u2014 an Osy# package. the inbox\u0027s people told in their bell \u2014 an item offered to them, work handed to them while its holder is away, a promise at risk or missed on what they hold, and a queue\u0027s leads when nobody picks an item up \u2014 in their own words and language, and never about an item they may not read; the leads are whoever the app\u0027s LeadsInbox policy says.",
       "availability": "Published",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "use": "use Osysharp.WorkQueues.Notifications@1;",
       "stars": 0,
       "source": "topic",
@@ -3424,6 +3455,7 @@
         "osy-completes-osysharp-notifications"
       ],
       "versions": [
+        "1.4.0",
         "1.3.0",
         "1.2.0",
         "1.1.0",
@@ -3431,14 +3463,14 @@
         "0.4.0",
         "0.3.1"
       ],
-      "minPlatform": "0.29.3"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.WorkQueues.Reports",
       "repository": "osysharp/workqueues",
       "description": "Osysharp.WorkQueues.Reports \u2014 an Osy# package. Osysharp.Reports sources for Osysharp.WorkQueues \u2014 arrived, done, first reply and time to done (median and slowest tenth), open now, and promises kept, by agent, queue, channel, organization, tier and priority.",
       "availability": "Published",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "use": "use Osysharp.WorkQueues.Reports@1;",
       "stars": 0,
       "source": "topic",
@@ -3448,6 +3480,7 @@
         "osy-completes-osysharp-reports"
       ],
       "versions": [
+        "1.5.0",
         "1.4.0",
         "1.3.0",
         "1.2.0",
@@ -3456,18 +3489,19 @@
         "0.3.0",
         "0.2.2"
       ],
-      "minPlatform": "0.29.3"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.WorkRepositories",
       "repository": "osysharp/workrepositories",
       "description": "Osysharp.WorkRepositories \u2014 an Osy# package. the shared repository of an assignment: evidence, correspondence, findings, documents, proposals, decisions and deliverables as typed items \u2014 each version kept with who or what added it and from what source, concurrent contributions kept side by side, standings and visible disagreements, access and retention per kind, items opened one by one to somebody who is not on the assignment.",
       "availability": "Published",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "use": "use Osysharp.WorkRepositories@2;",
       "stars": 0,
       "source": "topic",
       "versions": [
+        "2.1.0",
         "2.0.0",
         "1.5.0",
         "1.4.0",
@@ -3475,7 +3509,7 @@
         "1.2.0",
         "1.1.0"
       ],
-      "minPlatform": "0.29.1"
+      "minPlatform": "0.29.4"
     },
     {
       "name": "Osysharp.WorkRepositories.Agents",
